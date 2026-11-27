@@ -35,6 +35,10 @@ var link_room := ""   # room code from an invite link (?room=abcde)
 
 
 func _ready() -> void:
+	# Old builds pointed at a server address that does not exist; forget it.
+	if str(Save.data["settings"].get("server", "")) in ["wss://kitchen-clash-server.onrender.com", "ws://127.0.0.1:9080"] and OS.has_feature("web"):
+		Save.data["settings"]["server"] = ""
+		Save.save_game()
 	_read_web_link()
 
 
