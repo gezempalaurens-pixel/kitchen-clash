@@ -1,0 +1,343 @@
+{
+  "burger_shack": {
+    "name": {
+      "nl": "Burger Shack",
+      "en": "Burger Shack"
+    },
+    "gimmick": "none",
+    "palette": {
+      "wall": "#ffd77a",
+      "wall2": "#ffe6a6",
+      "accent": "#e8433a",
+      "wood": "#9c5d26"
+    },
+    "music": "diner_upbeat",
+    "appliances": [
+      "grill",
+      "fryer",
+      "soda"
+    ],
+    "holders": [
+      {
+        "id": "fries_warmer",
+        "x": 560,
+        "icon": "fries"
+      }
+    ],
+    "stations": [
+      {
+        "type": "source",
+        "item": "patty",
+        "x": 115
+      },
+      {
+        "type": "appliance",
+        "id": "grill",
+        "x": 335
+      },
+      {
+        "type": "source",
+        "item": "potato",
+        "x": 575
+      },
+      {
+        "type": "appliance",
+        "id": "fryer",
+        "x": 740
+      },
+      {
+        "type": "source",
+        "item": "bun",
+        "x": 910
+      },
+      {
+        "type": "source",
+        "item": "cheese",
+        "x": 1060
+      },
+      {
+        "type": "source",
+        "item": "lettuce",
+        "x": 1210
+      },
+      {
+        "type": "source",
+        "item": "cup",
+        "x": 1360
+      },
+      {
+        "type": "appliance",
+        "id": "soda",
+        "x": 1580
+      },
+      {
+        "type": "trash",
+        "x": 1830
+      }
+    ],
+    "levels_file": "res://data/levels/burger_shack.json",
+    "decor": [
+      {
+        "type": "register",
+        "x": 300
+      }
+    ],
+    "unlock_stars": 0,
+    "map": {
+      "x": 0.18,
+      "y": 0.55
+    },
+    "duel": {
+      "recipes": [
+        "burger",
+        "burger_cheese",
+        "burger_lettuce",
+        "burger_deluxe",
+        "fries",
+        "cola"
+      ],
+      "max_items": 3,
+      "customer_types": {
+        "normal": 4,
+        "hasty": 2,
+        "kid": 1,
+        "vip": 1
+      },
+      "spawn_interval": [
+        3.0,
+        5.0
+      ],
+      "patience_mult": 1.0
+    },
+    "patience_mult": 1.0
+  },
+  "sunny_bakery": {
+    "name": {
+      "nl": "Sunny Bakery",
+      "en": "Sunny Bakery"
+    },
+    "gimmick": "proofing",
+    "gimmick_text": {
+      "nl": "Deeg moet eerst rijzen in de rijskast voordat het de oven in kan.",
+      "en": "Dough must rise in the proofer before it can go into the oven."
+    },
+    "palette": {
+      "wall": "#ffd1dc",
+      "wall2": "#ffe4ec",
+      "accent": "#e85d9a",
+      "wood": "#a0663c"
+    },
+    "music": "bakery_swing",
+    "appliances": [
+      "proofer",
+      "oven",
+      "coffee"
+    ],
+    "holders": [
+      {
+        "id": "dough_tray",
+        "x": 330,
+        "icon": "risen_dough"
+      },
+      {
+        "id": "pastry_shelf",
+        "x": 560,
+        "icon": "croissant"
+      }
+    ],
+    "decor": [],
+    "stations": [
+      {
+        "type": "source",
+        "item": "dough",
+        "x": 100
+      },
+      {
+        "type": "appliance",
+        "id": "proofer",
+        "x": 330
+      },
+      {
+        "type": "appliance",
+        "id": "oven",
+        "x": 630
+      },
+      {
+        "type": "source",
+        "item": "cupcake",
+        "x": 860
+      },
+      {
+        "type": "source",
+        "item": "frosting",
+        "x": 1005
+      },
+      {
+        "type": "source",
+        "item": "sprinkles",
+        "x": 1150
+      },
+      {
+        "type": "source",
+        "item": "cherry",
+        "x": 1295
+      },
+      {
+        "type": "source",
+        "item": "cup",
+        "x": 1440
+      },
+      {
+        "type": "appliance",
+        "id": "coffee",
+        "x": 1620
+      },
+      {
+        "type": "trash",
+        "x": 1830
+      }
+    ],
+    "levels_file": "res://data/levels/sunny_bakery.json",
+    "unlock_stars": 12,
+    "map": {
+      "x": 0.42,
+      "y": 0.32
+    },
+    "duel": {
+      "recipes": [
+        "croissant",
+        "cupcake_frosting",
+        "cupcake_sprinkles",
+        "cupcake_cherry",
+        "cupcake_deluxe",
+        "coffee"
+      ],
+      "max_items": 3,
+      "customer_types": {
+        "normal": 4,
+        "hasty": 2,
+        "kid": 1,
+        "vip": 1
+      },
+      "spawn_interval": [
+        3.2,
+        5.2
+      ],
+      "patience_mult": 1.1
+    },
+    "patience_mult": 1.1
+  },
+  "pizza_volcano": {
+    "name": {
+      "nl": "Pizza Volcano",
+      "en": "Pizza Volcano"
+    },
+    "gimmick": "slicing",
+    "gimmick_text": {
+      "nl": "Elke pizza moet gesneden worden voordat je hem serveert.",
+      "en": "Every pizza must be sliced before you serve it."
+    },
+    "palette": {
+      "wall": "#ffb38a",
+      "wall2": "#ffc9a8",
+      "accent": "#d9381e",
+      "wood": "#7a3a1a"
+    },
+    "music": "pizza_tarantella",
+    "appliances": [
+      "stone_oven",
+      "lemon_tap"
+    ],
+    "holders": [],
+    "decor": [
+      {
+        "type": "register",
+        "x": 360
+      }
+    ],
+    "stations": [
+      {
+        "type": "source",
+        "item": "pizza_dough",
+        "x": 100
+      },
+      {
+        "type": "appliance",
+        "id": "stone_oven",
+        "x": 330
+      },
+      {
+        "type": "source",
+        "item": "board",
+        "x": 560
+      },
+      {
+        "type": "source",
+        "item": "sauce",
+        "x": 700
+      },
+      {
+        "type": "source",
+        "item": "mozzarella",
+        "x": 840
+      },
+      {
+        "type": "source",
+        "item": "pepperoni",
+        "x": 980
+      },
+      {
+        "type": "source",
+        "item": "mushroom",
+        "x": 1120
+      },
+      {
+        "type": "source",
+        "item": "cut",
+        "x": 1260
+      },
+      {
+        "type": "source",
+        "item": "cup",
+        "x": 1395
+      },
+      {
+        "type": "appliance",
+        "id": "lemon_tap",
+        "x": 1610
+      },
+      {
+        "type": "trash",
+        "x": 1840
+      }
+    ],
+    "levels_file": "res://data/levels/pizza_volcano.json",
+    "unlock_stars": 30,
+    "map": {
+      "x": 0.68,
+      "y": 0.5
+    },
+    "duel": {
+      "recipes": [
+        "pizza_margherita",
+        "pizza_pepperoni",
+        "pizza_funghi",
+        "pizza_special",
+        "lemonade"
+      ],
+      "max_items": 3,
+      "customer_types": {
+        "normal": 4,
+        "hasty": 2,
+        "kid": 1,
+        "vip": 1
+      },
+      "spawn_interval": [
+        4.0,
+        6.0
+      ],
+      "patience_mult": 1.45
+    },
+    "patience_mult": 1.45
+  }
+}

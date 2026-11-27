@@ -1,0 +1,72 @@
+{
+  "noodle_rocket": {
+    "name": {
+      "nl": "Noodle Rocket",
+      "en": "Noodle Rocket"
+    },
+    "gimmick_text": {
+      "nl": "Wok schudden: tik 3x op de wok.",
+      "en": "Shake the wok: tap it 3 times."
+    },
+    "map": {
+      "x": 0.86,
+      "y": 0.25
+    }
+  },
+  "taco_fiesta": {
+    "name": {
+      "nl": "Taco Fiesta",
+      "en": "Taco Fiesta"
+    },
+    "gimmick_text": {
+      "nl": "Kies de pikantheid per taco.",
+      "en": "Pick the spice level for each taco."
+    },
+    "map": {
+      "x": 0.12,
+      "y": 0.2
+    }
+  },
+  "frosty_scoops": {
+    "name": {
+      "nl": "Frosty Scoops",
+      "en": "Frosty Scoops"
+    },
+    "gimmick_text": {
+      "nl": "IJs smelt als het te lang wacht.",
+      "en": "Ice cream melts if it waits too long."
+    },
+    "map": {
+      "x": 0.3,
+      "y": 0.78
+    }
+  },
+  "ocean_grill": {
+    "name": {
+      "nl": "Ocean Grill",
+      "en": "Ocean Grill"
+    },
+    "gimmick_text": {
+      "nl": "Vis halverwege omdraaien.",
+      "en": "Flip the fish halfway."
+    },
+    "map": {
+      "x": 0.58,
+      "y": 0.8
+    }
+  },
+  "midnight_diner": {
+    "name": {
+      "nl": "Midnight Diner",
+      "en": "Midnight Diner"
+    },
+    "gimmick_text": {
+      "nl": "Nachtmodus: minder zicht, hoger tempo.",
+      "en": "Night mode: less light, faster pace."
+    },
+    "map": {
+      "x": 0.86,
+      "y": 0.72
+    }
+  }
+}

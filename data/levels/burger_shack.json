@@ -1,0 +1,1372 @@
+{
+  "restaurant": "burger_shack",
+  "levels": [
+    {
+      "id": 1,
+      "type": "solo",
+      "name": {
+        "nl": "Eerste dienst",
+        "en": "First shift"
+      },
+      "seed": 126401,
+      "customers": 6,
+      "time_limit": 0,
+      "recipes": [
+        "burger",
+        "cola"
+      ],
+      "max_items": 2,
+      "customer_types": {
+        "normal": 4
+      },
+      "spawn_interval": [
+        4.8,
+        6.8
+      ],
+      "patience_mult": 1.3,
+      "goals": {
+        "coins": [
+          60,
+          85,
+          110
+        ],
+        "requirements": []
+      },
+      "tutorial": [
+        {
+          "until": "cook_start:patty",
+          "text": {
+            "nl": "Tik op de doos met vlees: de burger gaat op de grill.",
+            "en": "Tap the meat box: the patty goes on the grill."
+          }
+        },
+        {
+          "until": "base_placed",
+          "text": {
+            "nl": "Tik op de broodmand: er komt een broodje op een bord.",
+            "en": "Tap the bun basket: a bun goes on a plate."
+          }
+        },
+        {
+          "until": "to_plate",
+          "text": {
+            "nl": "Groene ring? Tik op de pan: de burger gaat op het broodje.",
+            "en": "Green ring? Tap the pan: the patty goes on the bun."
+          }
+        },
+        {
+          "until": "cup_placed",
+          "text": {
+            "nl": "Tik op de bekers: er komt een beker onder de colatap.",
+            "en": "Tap the cups: a cup goes under the soda tap."
+          }
+        },
+        {
+          "until": "order_complete",
+          "text": {
+            "nl": "Tik op de klant: je geeft alles wat klaarstaat.",
+            "en": "Tap the customer to hand over everything that is ready."
+          }
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "type": "solo",
+      "name": {
+        "nl": "Friet erbij",
+        "en": "Add fries"
+      },
+      "seed": 126402,
+      "customers": 7,
+      "time_limit": 0,
+      "recipes": [
+        "burger",
+        "cola",
+        "fries"
+      ],
+      "max_items": 2,
+      "customer_types": {
+        "normal": 4
+      },
+      "spawn_interval": [
+        4.73,
+        6.72
+      ],
+      "patience_mult": 1.3,
+      "goals": {
+        "coins": [
+          75,
+          105,
+          135
+        ],
+        "requirements": [
+          {
+            "type": "max_lost",
+            "value": 2
+          }
+        ]
+      },
+      "tutorial": [
+        {
+          "until": "cook_start:potato",
+          "text": {
+            "nl": "Nieuw: tik op de aardappels. Ze gaan in de friteuse.",
+            "en": "New: tap the potatoes. They go into the fryer."
+          }
+        },
+        {
+          "until": "to_holder",
+          "text": {
+            "nl": "Klaar? Tik op de friteuse: de friet gaat naar de warmhoudbak.",
+            "en": "Done? Tap the fryer: the fries go to the warmer."
+          }
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "type": "solo",
+      "name": {
+        "nl": "Kaas!",
+        "en": "Cheese!"
+      },
+      "seed": 126403,
+      "customers": 7,
+      "time_limit": 0,
+      "recipes": [
+        "burger",
+        "cola",
+        "fries",
+        "burger_cheese"
+      ],
+      "max_items": 3,
+      "customer_types": {
+        "normal": 4,
+        "hasty": 1
+      },
+      "spawn_interval": [
+        4.66,
+        6.63
+      ],
+      "patience_mult": 1.15,
+      "goals": {
+        "coins": [
+          115,
+          165,
+          210
+        ],
+        "requirements": [
+          {
+            "type": "min_combo",
+            "value": 3
+          }
+        ]
+      },
+      "tutorial": [
+        {
+          "until": "topping_added:cheese",
+          "text": {
+            "nl": "Nieuw: kaas. Tik op een bord om het te kiezen en dan op de kaas.",
+            "en": "New: cheese. Tap a plate to select it, then tap the cheese."
+          }
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "type": "solo",
+      "name": {
+        "nl": "Groen en fris",
+        "en": "Fresh and green"
+      },
+      "seed": 126404,
+      "customers": 8,
+      "time_limit": 0,
+      "recipes": [
+        "burger",
+        "cola",
+        "fries",
+        "burger_cheese",
+        "burger_lettuce"
+      ],
+      "max_items": 3,
+      "customer_types": {
+        "normal": 4,
+        "hasty": 1,
+        "kid": 1
+      },
+      "spawn_interval": [
+        4.59,
+        6.55
+      ],
+      "patience_mult": 1.15,
+      "goals": {
+        "coins": [
+          100,
+          145,
+          185
+        ],
+        "requirements": [
+          {
+            "type": "no_burn"
+          }
+        ]
+      },
+      "tutorial": []
+    },
+    {
+      "id": 5,
+      "type": "solo",
+      "name": {
+        "nl": "Volle zaak",
+        "en": "Full house"
+      },
+      "seed": 126405,
+      "customers": 8,
+      "time_limit": 0,
+      "recipes": [
+        "burger",
+        "cola",
+        "fries",
+        "burger_cheese",
+        "burger_lettuce",
+        "burger_deluxe"
+      ],
+      "max_items": 3,
+      "customer_types": {
+        "normal": 4,
+        "hasty": 1,
+        "kid": 1
+      },
+      "spawn_interval": [
+        4.52,
+        6.47
+      ],
+      "patience_mult": 1,
+      "goals": {
+        "coins": [
+          105,
+          150,
+          195
+        ],
+        "requirements": [
+          {
+            "type": "max_lost",
+            "value": 1
+          }
+        ]
+      },
+      "tutorial": []
+    },
+    {
+      "id": 6,
+      "type": "duel",
+      "name": {
+        "nl": "Eerste duel",
+        "en": "First duel"
+      },
+      "seed": 6006,
+      "bot": "leerling",
+      "mode": "quick",
+      "goals": {
+        "margin": [
+          1,
+          40,
+          100
+        ],
+        "requirements": []
+      },
+      "tutorial": [
+        {
+          "until": "never",
+          "text": {
+            "nl": "Je eerste duel! Wie na 90 seconden de meeste punten heeft, wint. Vul je meter met serveren en gebruik je power-ups.",
+            "en": "Your first duel! Most points after 90 seconds wins. Serve to charge your meter and use power-ups."
+          }
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "type": "solo",
+      "name": {
+        "nl": "Vaste klanten",
+        "en": "Regulars"
+      },
+      "seed": 126407,
+      "customers": 9,
+      "time_limit": 81,
+      "recipes": [
+        "burger",
+        "cola",
+        "fries",
+        "burger_cheese",
+        "burger_lettuce",
+        "burger_deluxe"
+      ],
+      "max_items": 3,
+      "customer_types": {
+        "normal": 4,
+        "hasty": 1,
+        "kid": 1,
+        "vip": 1
+      },
+      "spawn_interval": [
+        4.39,
+        6.3
+      ],
+      "patience_mult": 1,
+      "goals": {
+        "coins": [
+          155,
+          220,
+          285
+        ],
+        "requirements": [
+          {
+            "type": "max_lost",
+            "value": 2
+          }
+        ]
+      },
+      "tutorial": []
+    },
+    {
+      "id": 8,
+      "type": "solo",
+      "name": {
+        "nl": "Snelle handen",
+        "en": "Quick hands"
+      },
+      "seed": 126408,
+      "customers": 10,
+      "time_limit": 0,
+      "recipes": [
+        "burger",
+        "cola",
+        "fries",
+        "burger_cheese",
+        "burger_lettuce",
+        "burger_deluxe"
+      ],
+      "max_items": 3,
+      "customer_types": {
+        "normal": 4,
+        "hasty": 1,
+        "kid": 1,
+        "vip": 1,
+        "critic": 1
+      },
+      "spawn_interval": [
+        4.32,
+        6.22
+      ],
+      "patience_mult": 1,
+      "goals": {
+        "coins": [
+          95,
+          140,
+          175
+        ],
+        "requirements": [
+          {
+            "type": "min_combo",
+            "value": 3
+          }
+        ]
+      },
+      "tutorial": []
+    },
+    {
+      "id": 9,
+      "type": "solo",
+      "name": {
+        "nl": "Drukke dinsdag",
+        "en": "Busy Tuesday"
+      },
+      "seed": 126409,
+      "customers": 10,
+      "time_limit": 0,
+      "recipes": [
+        "burger",
+        "cola",
+        "fries",
+        "burger_cheese",
+        "burger_lettuce",
+        "burger_deluxe"
+      ],
+      "max_items": 4,
+      "customer_types": {
+        "normal": 4,
+        "hasty": 1,
+        "kid": 1,
+        "vip": 1,
+        "critic": 1
+      },
+      "spawn_interval": [
+        4.25,
+        6.14
+      ],
+      "patience_mult": 1,
+      "goals": {
+        "coins": [
+          135,
+          195,
+          245
+        ],
+        "requirements": [
+          {
+            "type": "no_burn"
+          }
+        ]
+      },
+      "tutorial": []
+    },
+    {
+      "id": 10,
+      "type": "solo",
+      "name": {
+        "nl": "Baas: Feestavond",
+        "en": "Boss: Party night"
+      },
+      "seed": 126410,
+      "customers": 11,
+      "time_limit": 0,
+      "recipes": [
+        "burger",
+        "cola",
+        "fries",
+        "burger_cheese",
+        "burger_lettuce",
+        "burger_deluxe"
+      ],
+      "max_items": 4,
+      "customer_types": {
+        "normal": 4,
+        "hasty": 1,
+        "kid": 1,
+        "vip": 1,
+        "critic": 1
+      },
+      "spawn_interval": [
+        4.18,
+        6.06
+      ],
+      "patience_mult": 1,
+      "goals": {
+        "coins": [
+          260,
+          375,
+          475
+        ],
+        "requirements": [
+          {
+            "type": "max_lost",
+            "value": 1
+          }
+        ]
+      },
+      "tutorial": [],
+      "final_customer": "boss"
+    },
+    {
+      "id": 11,
+      "type": "solo",
+      "name": {
+        "nl": "Regenachtige dag",
+        "en": "Rainy day"
+      },
+      "seed": 126411,
+      "customers": 11,
+      "time_limit": 0,
+      "recipes": [
+        "burger",
+        "cola",
+        "fries",
+        "burger_cheese",
+        "burger_lettuce",
+        "burger_deluxe"
+      ],
+      "max_items": 4,
+      "customer_types": {
+        "normal": 4,
+        "hasty": 1,
+        "kid": 1,
+        "vip": 1,
+        "critic": 1
+      },
+      "spawn_interval": [
+        4.11,
+        5.97
+      ],
+      "patience_mult": 1,
+      "goals": {
+        "coins": [
+          160,
+          235,
+          300
+        ],
+        "requirements": []
+      },
+      "tutorial": []
+    },
+    {
+      "id": 12,
+      "type": "solo",
+      "name": {
+        "nl": "Zaterdagdrukte",
+        "en": "Saturday crowd"
+      },
+      "seed": 126412,
+      "customers": 12,
+      "time_limit": 0,
+      "recipes": [
+        "burger",
+        "cola",
+        "fries",
+        "burger_cheese",
+        "burger_lettuce",
+        "burger_deluxe"
+      ],
+      "max_items": 4,
+      "customer_types": {
+        "normal": 4,
+        "hasty": 2,
+        "kid": 1,
+        "vip": 1,
+        "critic": 1
+      },
+      "spawn_interval": [
+        4.04,
+        5.89
+      ],
+      "patience_mult": 1,
+      "goals": {
+        "coins": [
+          145,
+          210,
+          265
+        ],
+        "requirements": [
+          {
+            "type": "max_lost",
+            "value": 2
+          }
+        ]
+      },
+      "tutorial": []
+    },
+    {
+      "id": 13,
+      "type": "solo",
+      "name": {
+        "nl": "Vroege vogels",
+        "en": "Early birds"
+      },
+      "seed": 126413,
+      "customers": 12,
+      "time_limit": 0,
+      "recipes": [
+        "burger",
+        "cola",
+        "fries",
+        "burger_cheese",
+        "burger_lettuce",
+        "burger_deluxe"
+      ],
+      "max_items": 4,
+      "customer_types": {
+        "normal": 4,
+        "hasty": 2,
+        "kid": 1,
+        "vip": 1,
+        "critic": 1
+      },
+      "spawn_interval": [
+        3.97,
+        5.81
+      ],
+      "patience_mult": 1,
+      "goals": {
+        "coins": [
+          170,
+          245,
+          315
+        ],
+        "requirements": [
+          {
+            "type": "min_combo",
+            "value": 4
+          }
+        ]
+      },
+      "tutorial": []
+    },
+    {
+      "id": 14,
+      "type": "solo",
+      "name": {
+        "nl": "Late gasten",
+        "en": "Late guests"
+      },
+      "seed": 126414,
+      "customers": 13,
+      "time_limit": 117,
+      "recipes": [
+        "burger",
+        "cola",
+        "fries",
+        "burger_cheese",
+        "burger_lettuce",
+        "burger_deluxe"
+      ],
+      "max_items": 4,
+      "customer_types": {
+        "normal": 4,
+        "hasty": 2,
+        "kid": 1,
+        "vip": 1,
+        "critic": 1
+      },
+      "spawn_interval": [
+        3.9,
+        5.72
+      ],
+      "patience_mult": 1,
+      "goals": {
+        "coins": [
+          160,
+          230,
+          295
+        ],
+        "requirements": [
+          {
+            "type": "no_burn"
+          }
+        ]
+      },
+      "tutorial": []
+    },
+    {
+      "id": 15,
+      "type": "solo",
+      "name": {
+        "nl": "Zondagsbrunch",
+        "en": "Sunday brunch"
+      },
+      "seed": 126415,
+      "customers": 13,
+      "time_limit": 0,
+      "recipes": [
+        "burger",
+        "cola",
+        "fries",
+        "burger_cheese",
+        "burger_lettuce",
+        "burger_deluxe"
+      ],
+      "max_items": 4,
+      "customer_types": {
+        "normal": 4,
+        "hasty": 2,
+        "kid": 1,
+        "vip": 1,
+        "critic": 1
+      },
+      "spawn_interval": [
+        3.83,
+        5.64
+      ],
+      "patience_mult": 1,
+      "goals": {
+        "coins": [
+          150,
+          215,
+          275
+        ],
+        "requirements": [
+          {
+            "type": "max_lost",
+            "value": 1
+          }
+        ]
+      },
+      "tutorial": []
+    },
+    {
+      "id": 16,
+      "type": "solo",
+      "name": {
+        "nl": "Hittegolf",
+        "en": "Heatwave"
+      },
+      "seed": 126416,
+      "customers": 14,
+      "time_limit": 0,
+      "recipes": [
+        "burger",
+        "cola",
+        "fries",
+        "burger_cheese",
+        "burger_lettuce",
+        "burger_deluxe"
+      ],
+      "max_items": 4,
+      "customer_types": {
+        "normal": 4,
+        "hasty": 2,
+        "kid": 1,
+        "vip": 1,
+        "critic": 1
+      },
+      "spawn_interval": [
+        3.77,
+        5.56
+      ],
+      "patience_mult": 1,
+      "goals": {
+        "coins": [
+          155,
+          225,
+          290
+        ],
+        "requirements": []
+      },
+      "tutorial": []
+    },
+    {
+      "id": 17,
+      "type": "solo",
+      "name": {
+        "nl": "Marktdag",
+        "en": "Market day"
+      },
+      "seed": 126417,
+      "customers": 14,
+      "time_limit": 0,
+      "recipes": [
+        "burger",
+        "cola",
+        "fries",
+        "burger_cheese",
+        "burger_lettuce",
+        "burger_deluxe"
+      ],
+      "max_items": 4,
+      "customer_types": {
+        "normal": 4,
+        "hasty": 2,
+        "kid": 1,
+        "vip": 1,
+        "critic": 1
+      },
+      "spawn_interval": [
+        3.7,
+        5.48
+      ],
+      "patience_mult": 1,
+      "goals": {
+        "coins": [
+          140,
+          205,
+          260
+        ],
+        "requirements": [
+          {
+            "type": "max_lost",
+            "value": 4
+          }
+        ]
+      },
+      "tutorial": []
+    },
+    {
+      "id": 18,
+      "type": "solo",
+      "name": {
+        "nl": "Schoolreisje",
+        "en": "School trip"
+      },
+      "seed": 126418,
+      "customers": 15,
+      "time_limit": 0,
+      "recipes": [
+        "burger",
+        "cola",
+        "fries",
+        "burger_cheese",
+        "burger_lettuce",
+        "burger_deluxe"
+      ],
+      "max_items": 4,
+      "customer_types": {
+        "normal": 4,
+        "hasty": 2,
+        "kid": 1,
+        "vip": 1,
+        "critic": 1
+      },
+      "spawn_interval": [
+        3.63,
+        5.39
+      ],
+      "patience_mult": 1,
+      "goals": {
+        "coins": [
+          135,
+          195,
+          245
+        ],
+        "requirements": [
+          {
+            "type": "min_combo",
+            "value": 4
+          }
+        ]
+      },
+      "tutorial": []
+    },
+    {
+      "id": 19,
+      "type": "solo",
+      "name": {
+        "nl": "Tafel voor twintig",
+        "en": "Table for twenty"
+      },
+      "seed": 126419,
+      "customers": 15,
+      "time_limit": 0,
+      "recipes": [
+        "burger",
+        "cola",
+        "fries",
+        "burger_cheese",
+        "burger_lettuce",
+        "burger_deluxe"
+      ],
+      "max_items": 4,
+      "customer_types": {
+        "normal": 4,
+        "hasty": 2,
+        "kid": 1,
+        "vip": 1,
+        "critic": 1
+      },
+      "spawn_interval": [
+        3.56,
+        5.31
+      ],
+      "patience_mult": 1,
+      "goals": {
+        "coins": [
+          210,
+          300,
+          380
+        ],
+        "requirements": [
+          {
+            "type": "no_burn"
+          }
+        ]
+      },
+      "tutorial": []
+    },
+    {
+      "id": 20,
+      "type": "solo",
+      "name": {
+        "nl": "Baas: Proeverij",
+        "en": "Boss: Tasting"
+      },
+      "seed": 126420,
+      "customers": 16,
+      "time_limit": 0,
+      "recipes": [
+        "burger",
+        "cola",
+        "fries",
+        "burger_cheese",
+        "burger_lettuce",
+        "burger_deluxe"
+      ],
+      "max_items": 4,
+      "customer_types": {
+        "normal": 4,
+        "hasty": 2,
+        "kid": 1,
+        "vip": 1,
+        "critic": 1
+      },
+      "spawn_interval": [
+        3.49,
+        5.23
+      ],
+      "patience_mult": 1,
+      "goals": {
+        "coins": [
+          360,
+          520,
+          660
+        ],
+        "requirements": [
+          {
+            "type": "max_lost",
+            "value": 3
+          }
+        ]
+      },
+      "tutorial": [],
+      "final_customer": "boss"
+    },
+    {
+      "id": 21,
+      "type": "solo",
+      "name": {
+        "nl": "Prijsuitreiking",
+        "en": "Award night"
+      },
+      "seed": 126421,
+      "customers": 16,
+      "time_limit": 144,
+      "recipes": [
+        "burger",
+        "cola",
+        "fries",
+        "burger_cheese",
+        "burger_lettuce",
+        "burger_deluxe"
+      ],
+      "max_items": 4,
+      "customer_types": {
+        "normal": 4,
+        "hasty": 2,
+        "kid": 1,
+        "vip": 1,
+        "critic": 1
+      },
+      "spawn_interval": [
+        3.42,
+        5.14
+      ],
+      "patience_mult": 1,
+      "goals": {
+        "coins": [
+          230,
+          335,
+          425
+        ],
+        "requirements": []
+      },
+      "tutorial": []
+    },
+    {
+      "id": 22,
+      "type": "solo",
+      "name": {
+        "nl": "Bruiloftsbuffet",
+        "en": "Wedding buffet"
+      },
+      "seed": 126422,
+      "customers": 17,
+      "time_limit": 0,
+      "recipes": [
+        "burger",
+        "cola",
+        "fries",
+        "burger_cheese",
+        "burger_lettuce",
+        "burger_deluxe"
+      ],
+      "max_items": 4,
+      "customer_types": {
+        "normal": 4,
+        "hasty": 2,
+        "kid": 1,
+        "vip": 1,
+        "critic": 1
+      },
+      "spawn_interval": [
+        3.35,
+        5.06
+      ],
+      "patience_mult": 1,
+      "goals": {
+        "coins": [
+          225,
+          320,
+          410
+        ],
+        "requirements": [
+          {
+            "type": "max_lost",
+            "value": 2
+          }
+        ]
+      },
+      "tutorial": []
+    },
+    {
+      "id": 23,
+      "type": "solo",
+      "name": {
+        "nl": "Stadsfeest",
+        "en": "City festival"
+      },
+      "seed": 126423,
+      "customers": 17,
+      "time_limit": 0,
+      "recipes": [
+        "burger",
+        "cola",
+        "fries",
+        "burger_cheese",
+        "burger_lettuce",
+        "burger_deluxe"
+      ],
+      "max_items": 4,
+      "customer_types": {
+        "normal": 4,
+        "hasty": 2,
+        "kid": 1,
+        "vip": 1,
+        "critic": 1
+      },
+      "spawn_interval": [
+        3.28,
+        4.98
+      ],
+      "patience_mult": 1,
+      "goals": {
+        "coins": [
+          215,
+          310,
+          395
+        ],
+        "requirements": [
+          {
+            "type": "min_combo",
+            "value": 3
+          }
+        ]
+      },
+      "tutorial": []
+    },
+    {
+      "id": 24,
+      "type": "solo",
+      "name": {
+        "nl": "Nachtdienst",
+        "en": "Night shift"
+      },
+      "seed": 126424,
+      "customers": 18,
+      "time_limit": 0,
+      "recipes": [
+        "burger",
+        "cola",
+        "fries",
+        "burger_cheese",
+        "burger_lettuce",
+        "burger_deluxe"
+      ],
+      "max_items": 4,
+      "customer_types": {
+        "normal": 4,
+        "hasty": 2,
+        "kid": 1,
+        "vip": 1,
+        "critic": 1
+      },
+      "spawn_interval": [
+        3.21,
+        4.9
+      ],
+      "patience_mult": 1,
+      "goals": {
+        "coins": [
+          290,
+          415,
+          530
+        ],
+        "requirements": [
+          {
+            "type": "no_burn"
+          }
+        ]
+      },
+      "tutorial": []
+    },
+    {
+      "id": 25,
+      "type": "solo",
+      "name": {
+        "nl": "Recordpoging",
+        "en": "Record attempt"
+      },
+      "seed": 126425,
+      "customers": 18,
+      "time_limit": 0,
+      "recipes": [
+        "burger",
+        "cola",
+        "fries",
+        "burger_cheese",
+        "burger_lettuce",
+        "burger_deluxe"
+      ],
+      "max_items": 4,
+      "customer_types": {
+        "normal": 4,
+        "hasty": 2,
+        "kid": 1,
+        "vip": 1,
+        "critic": 1
+      },
+      "spawn_interval": [
+        3.14,
+        4.81
+      ],
+      "patience_mult": 1,
+      "goals": {
+        "coins": [
+          230,
+          330,
+          420
+        ],
+        "requirements": [
+          {
+            "type": "max_lost",
+            "value": 3
+          }
+        ]
+      },
+      "tutorial": []
+    },
+    {
+      "id": 26,
+      "type": "solo",
+      "name": {
+        "nl": "Groot diner",
+        "en": "Grand dinner"
+      },
+      "seed": 126426,
+      "customers": 19,
+      "time_limit": 0,
+      "recipes": [
+        "burger",
+        "cola",
+        "fries",
+        "burger_cheese",
+        "burger_lettuce",
+        "burger_deluxe"
+      ],
+      "max_items": 4,
+      "customer_types": {
+        "normal": 4,
+        "hasty": 2,
+        "kid": 1,
+        "vip": 1,
+        "critic": 1
+      },
+      "spawn_interval": [
+        3.08,
+        4.73
+      ],
+      "patience_mult": 1,
+      "goals": {
+        "coins": [
+          270,
+          385,
+          495
+        ],
+        "requirements": []
+      },
+      "tutorial": []
+    },
+    {
+      "id": 27,
+      "type": "solo",
+      "name": {
+        "nl": "Kampioenschap",
+        "en": "Championship"
+      },
+      "seed": 126427,
+      "customers": 19,
+      "time_limit": 0,
+      "recipes": [
+        "burger",
+        "cola",
+        "fries",
+        "burger_cheese",
+        "burger_lettuce",
+        "burger_deluxe"
+      ],
+      "max_items": 4,
+      "customer_types": {
+        "normal": 4,
+        "hasty": 2,
+        "kid": 1,
+        "vip": 1,
+        "critic": 1
+      },
+      "spawn_interval": [
+        3.01,
+        4.65
+      ],
+      "patience_mult": 1,
+      "goals": {
+        "coins": [
+          290,
+          415,
+          535
+        ],
+        "requirements": [
+          {
+            "type": "max_lost",
+            "value": 2
+          }
+        ]
+      },
+      "tutorial": []
+    },
+    {
+      "id": 28,
+      "type": "solo",
+      "name": {
+        "nl": "Gala-avond",
+        "en": "Gala night"
+      },
+      "seed": 126428,
+      "customers": 20,
+      "time_limit": 180,
+      "recipes": [
+        "burger",
+        "cola",
+        "fries",
+        "burger_cheese",
+        "burger_lettuce",
+        "burger_deluxe"
+      ],
+      "max_items": 4,
+      "customer_types": {
+        "normal": 4,
+        "hasty": 2,
+        "kid": 1,
+        "vip": 1,
+        "critic": 1
+      },
+      "spawn_interval": [
+        2.94,
+        4.57
+      ],
+      "patience_mult": 1,
+      "goals": {
+        "coins": [
+          210,
+          300,
+          380
+        ],
+        "requirements": [
+          {
+            "type": "min_combo",
+            "value": 5
+          }
+        ]
+      },
+      "tutorial": []
+    },
+    {
+      "id": 29,
+      "type": "solo",
+      "name": {
+        "nl": "Topdrukte",
+        "en": "Peak hour"
+      },
+      "seed": 126429,
+      "customers": 20,
+      "time_limit": 0,
+      "recipes": [
+        "burger",
+        "cola",
+        "fries",
+        "burger_cheese",
+        "burger_lettuce",
+        "burger_deluxe"
+      ],
+      "max_items": 4,
+      "customer_types": {
+        "normal": 4,
+        "hasty": 2,
+        "kid": 1,
+        "vip": 1,
+        "critic": 1
+      },
+      "spawn_interval": [
+        2.87,
+        4.48
+      ],
+      "patience_mult": 1,
+      "goals": {
+        "coins": [
+          200,
+          290,
+          370
+        ],
+        "requirements": [
+          {
+            "type": "no_burn"
+          }
+        ]
+      },
+      "tutorial": []
+    },
+    {
+      "id": 30,
+      "type": "solo",
+      "name": {
+        "nl": "Baas: Eindbaas",
+        "en": "Boss: Final boss"
+      },
+      "seed": 126430,
+      "customers": 20,
+      "time_limit": 0,
+      "recipes": [
+        "burger",
+        "cola",
+        "fries",
+        "burger_cheese",
+        "burger_lettuce",
+        "burger_deluxe"
+      ],
+      "max_items": 4,
+      "customer_types": {
+        "normal": 4,
+        "hasty": 2,
+        "kid": 1,
+        "vip": 1,
+        "critic": 1
+      },
+      "spawn_interval": [
+        2.8,
+        4.4
+      ],
+      "patience_mult": 1,
+      "goals": {
+        "coins": [
+          315,
+          455,
+          580
+        ],
+        "requirements": [
+          {
+            "type": "max_lost",
+            "value": 3
+          }
+        ]
+      },
+      "tutorial": [],
+      "final_customer": "boss"
+    }
+  ]
+}

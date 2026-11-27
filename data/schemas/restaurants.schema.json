@@ -1,0 +1,163 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Kitchen Clash restaurants.json",
+  "type": "object",
+  "additionalProperties": {
+    "type": "object",
+    "required": [
+      "name",
+      "palette",
+      "appliances",
+      "stations",
+      "levels_file"
+    ],
+    "properties": {
+      "name": {
+        "type": "object",
+        "required": [
+          "nl"
+        ]
+      },
+      "gimmick": {
+        "type": "string"
+      },
+      "palette": {
+        "type": "object",
+        "properties": {
+          "wall": {
+            "type": "string"
+          },
+          "wall2": {
+            "type": "string"
+          },
+          "accent": {
+            "type": "string"
+          },
+          "wood": {
+            "type": "string"
+          }
+        }
+      },
+      "music": {
+        "type": "string"
+      },
+      "appliances": {
+        "type": "array",
+        "items": {
+          "type": "string"
+        }
+      },
+      "holders": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "required": [
+            "id",
+            "x",
+            "icon"
+          ],
+          "properties": {
+            "id": {
+              "type": "string"
+            },
+            "x": {
+              "type": "number"
+            },
+            "icon": {
+              "type": "string"
+            }
+          }
+        }
+      },
+      "stations": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "required": [
+            "type",
+            "x"
+          ],
+          "properties": {
+            "type": {
+              "enum": [
+                "source",
+                "appliance",
+                "trash"
+              ]
+            },
+            "item": {
+              "type": "string"
+            },
+            "id": {
+              "type": "string"
+            },
+            "x": {
+              "type": "number",
+              "description": "Centre x in the 1920x1080 design space"
+            }
+          }
+        }
+      },
+      "levels_file": {
+        "type": "string"
+      },
+      "decor": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "properties": {
+            "type": {
+              "type": "string"
+            },
+            "x": {
+              "type": "number"
+            }
+          }
+        }
+      },
+      "unlock_stars": {
+        "type": "integer"
+      },
+      "patience_mult": {
+        "type": "number"
+      },
+      "gimmick_text": {
+        "type": "object"
+      },
+      "map": {
+        "type": "object",
+        "properties": {
+          "x": {
+            "type": "number"
+          },
+          "y": {
+            "type": "number"
+          }
+        }
+      },
+      "duel": {
+        "type": "object",
+        "required": [
+          "recipes"
+        ],
+        "properties": {
+          "recipes": {
+            "type": "array"
+          },
+          "max_items": {
+            "type": "integer"
+          },
+          "customer_types": {
+            "type": "object"
+          },
+          "spawn_interval": {
+            "type": "array"
+          },
+          "patience_mult": {
+            "type": "number"
+          }
+        }
+      }
+    }
+  }
+}

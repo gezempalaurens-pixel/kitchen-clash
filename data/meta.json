@@ -1,0 +1,437 @@
+{
+  "daily_login": [
+    {
+      "coins": 50
+    },
+    {
+      "coins": 80
+    },
+    {
+      "gems": 5
+    },
+    {
+      "coins": 150
+    },
+    {
+      "keys": 1
+    },
+    {
+      "gems": 10
+    },
+    {
+      "chest": "gold"
+    }
+  ],
+  "quests": [
+    {
+      "id": "win_duels",
+      "text": {
+        "nl": "Win %d duels",
+        "en": "Win %d duels"
+      },
+      "event": "duel_win",
+      "targets": [
+        1,
+        2,
+        3
+      ],
+      "reward": {
+        "coins": 120
+      }
+    },
+    {
+      "id": "combo",
+      "text": {
+        "nl": "Haal een combo van %d",
+        "en": "Reach a combo of %d"
+      },
+      "event": "combo",
+      "targets": [
+        8,
+        12,
+        15
+      ],
+      "mode": "max",
+      "reward": {
+        "coins": 100
+      }
+    },
+    {
+      "id": "served",
+      "text": {
+        "nl": "Help %d klanten",
+        "en": "Serve %d customers"
+      },
+      "event": "served",
+      "targets": [
+        20,
+        30,
+        50
+      ],
+      "reward": {
+        "coins": 80
+      }
+    },
+    {
+      "id": "stars",
+      "text": {
+        "nl": "Verdien %d sterren",
+        "en": "Earn %d stars"
+      },
+      "event": "stars",
+      "targets": [
+        3,
+        5,
+        8
+      ],
+      "reward": {
+        "gems": 3
+      }
+    },
+    {
+      "id": "perfect",
+      "text": {
+        "nl": "Bedien %d klanten met 5 hartjes",
+        "en": "Serve %d customers with 5 hearts"
+      },
+      "event": "perfect",
+      "targets": [
+        5,
+        10,
+        15
+      ],
+      "reward": {
+        "coins": 90
+      }
+    },
+    {
+      "id": "powerups",
+      "text": {
+        "nl": "Gebruik %d power-ups",
+        "en": "Use %d power-ups"
+      },
+      "event": "powerup",
+      "targets": [
+        3,
+        5,
+        8
+      ],
+      "reward": {
+        "keys": 1
+      }
+    },
+    {
+      "id": "levels",
+      "text": {
+        "nl": "Speel %d levels",
+        "en": "Play %d levels"
+      },
+      "event": "level_played",
+      "targets": [
+        2,
+        3,
+        5
+      ],
+      "reward": {
+        "coins": 70
+      }
+    }
+  ],
+  "chests": {
+    "wood": {
+      "name": {
+        "nl": "Houten kist",
+        "en": "Wooden chest"
+      },
+      "keys": 1,
+      "coins": [
+        40,
+        90
+      ],
+      "gems": [
+        0,
+        2
+      ],
+      "cosmetic_chance": 0.1,
+      "color": "#b9743a"
+    },
+    "silver": {
+      "name": {
+        "nl": "Zilveren kist",
+        "en": "Silver chest"
+      },
+      "keys": 2,
+      "coins": [
+        100,
+        200
+      ],
+      "gems": [
+        2,
+        6
+      ],
+      "cosmetic_chance": 0.3,
+      "color": "#b8c4cc"
+    },
+    "gold": {
+      "name": {
+        "nl": "Gouden kist",
+        "en": "Golden chest"
+      },
+      "keys": 3,
+      "coins": [
+        250,
+        450
+      ],
+      "gems": [
+        6,
+        15
+      ],
+      "cosmetic_chance": 0.7,
+      "color": "#ffc928"
+    }
+  },
+  "pass": {
+    "tiers": 30,
+    "xp_per_tier": 100,
+    "premium_gems": 300,
+    "season_start": "2026-01-01",
+    "season_days": 28
+  },
+  "cosmetics": {
+    "hat_white": {
+      "slot": "hat",
+      "name": {
+        "nl": "Witte koksmuts",
+        "en": "White toque"
+      },
+      "color": "#ffffff",
+      "price": {
+        "coins": 0
+      }
+    },
+    "hat_red": {
+      "slot": "hat",
+      "name": {
+        "nl": "Rode koksmuts",
+        "en": "Red toque"
+      },
+      "color": "#ff6b5e",
+      "price": {
+        "coins": 400
+      }
+    },
+    "hat_blue": {
+      "slot": "hat",
+      "name": {
+        "nl": "Blauwe koksmuts",
+        "en": "Blue toque"
+      },
+      "color": "#6fb3ff",
+      "price": {
+        "coins": 400
+      }
+    },
+    "hat_gold": {
+      "slot": "hat",
+      "name": {
+        "nl": "Gouden koksmuts",
+        "en": "Gold toque"
+      },
+      "color": "#ffd23a",
+      "price": {
+        "gems": 40
+      }
+    },
+    "hat_mint": {
+      "slot": "hat",
+      "name": {
+        "nl": "Mint koksmuts",
+        "en": "Mint toque"
+      },
+      "color": "#8ff0c8",
+      "price": {
+        "pass": true
+      }
+    },
+    "apron_white": {
+      "slot": "apron",
+      "name": {
+        "nl": "Wit schort",
+        "en": "White apron"
+      },
+      "color": "#ffffff",
+      "price": {
+        "coins": 0
+      }
+    },
+    "apron_red": {
+      "slot": "apron",
+      "name": {
+        "nl": "Rood schort",
+        "en": "Red apron"
+      },
+      "color": "#e8433a",
+      "price": {
+        "coins": 300
+      }
+    },
+    "apron_blue": {
+      "slot": "apron",
+      "name": {
+        "nl": "Blauw schort",
+        "en": "Blue apron"
+      },
+      "color": "#2f7fd8",
+      "price": {
+        "coins": 300
+      }
+    },
+    "apron_black": {
+      "slot": "apron",
+      "name": {
+        "nl": "Zwart schort",
+        "en": "Black apron"
+      },
+      "color": "#2b2b2b",
+      "price": {
+        "gems": 30
+      }
+    },
+    "apron_gold": {
+      "slot": "apron",
+      "name": {
+        "nl": "Gouden schort",
+        "en": "Gold apron"
+      },
+      "color": "#ffc928",
+      "price": {
+        "pass": true
+      }
+    },
+    "acc_glasses": {
+      "slot": "acc",
+      "acc": "glasses",
+      "name": {
+        "nl": "Bril",
+        "en": "Glasses"
+      },
+      "price": {
+        "coins": 250
+      }
+    },
+    "acc_scarf": {
+      "slot": "acc",
+      "acc": "scarf",
+      "name": {
+        "nl": "Sjaaltje",
+        "en": "Scarf"
+      },
+      "price": {
+        "coins": 250
+      }
+    },
+    "acc_bowtie": {
+      "slot": "acc",
+      "acc": "bowtie",
+      "name": {
+        "nl": "Strikje",
+        "en": "Bow tie"
+      },
+      "price": {
+        "gems": 20
+      }
+    },
+    "skin_classic": {
+      "slot": "kitchen",
+      "name": {
+        "nl": "Klassiek",
+        "en": "Classic"
+      },
+      "colors": {},
+      "price": {
+        "coins": 0
+      }
+    },
+    "skin_mint": {
+      "slot": "kitchen",
+      "name": {
+        "nl": "Mint",
+        "en": "Mint"
+      },
+      "colors": {
+        "wall": "#bdf2df",
+        "wall2": "#d6f8ec",
+        "tile": "#e0fff4",
+        "worktop": "#a9d8c8"
+      },
+      "price": {
+        "coins": 800
+      }
+    },
+    "skin_candy": {
+      "slot": "kitchen",
+      "name": {
+        "nl": "Snoep",
+        "en": "Candy"
+      },
+      "colors": {
+        "wall": "#ffc2e0",
+        "wall2": "#ffdcee",
+        "tile": "#fff0f8",
+        "worktop": "#e8b9d6"
+      },
+      "price": {
+        "gems": 50
+      }
+    },
+    "skin_night": {
+      "slot": "kitchen",
+      "name": {
+        "nl": "Nacht",
+        "en": "Night"
+      },
+      "colors": {
+        "wall": "#5a5f8a",
+        "wall2": "#6a70a0",
+        "tile": "#c3c8e8",
+        "worktop": "#8e94b8"
+      },
+      "price": {
+        "pass": true
+      }
+    }
+  },
+  "pass_premium_rewards": {
+    "5": "hat_mint",
+    "15": "apron_gold",
+    "25": "skin_night"
+  },
+  "cup": {
+    "size": 8,
+    "mode": "quick",
+    "rewards": [
+      {
+        "coins": 100
+      },
+      {
+        "coins": 250,
+        "keys": 1
+      },
+      {
+        "coins": 500,
+        "gems": 20,
+        "chest": "gold"
+      }
+    ],
+    "bot_pool": [
+      "leerling",
+      "kok",
+      "kok",
+      "souschef",
+      "souschef",
+      "chef",
+      "chef",
+      "meesterchef"
+    ]
+  }
+}

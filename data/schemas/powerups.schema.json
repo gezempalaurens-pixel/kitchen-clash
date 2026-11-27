@@ -1,0 +1,53 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Kitchen Clash powerups.json",
+  "type": "object",
+  "additionalProperties": {
+    "type": "object",
+    "required": [
+      "kind",
+      "name",
+      "desc",
+      "icon"
+    ],
+    "properties": {
+      "kind": {
+        "enum": [
+          "sabotage",
+          "defense"
+        ]
+      },
+      "name": {
+        "type": "object"
+      },
+      "desc": {
+        "type": "object"
+      },
+      "icon": {
+        "type": "string"
+      },
+      "duration": {
+        "type": "number"
+      },
+      "weight_seconds": {
+        "type": "number",
+        "description": "How much this counts toward the 25% sabotage cap"
+      },
+      "burn_seconds": {
+        "type": "number"
+      },
+      "serve_delay": {
+        "type": "number"
+      },
+      "customers": {
+        "type": "integer"
+      },
+      "customer_type": {
+        "type": "string"
+      },
+      "speed": {
+        "type": "number"
+      }
+    }
+  }
+}

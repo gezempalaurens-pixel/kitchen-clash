@@ -1,0 +1,42 @@
+; Engine configuration file.
+; Kitchen Clash: Cooking Duels — Godot 4.3+
+
+config_version=5
+
+[application]
+
+config/name="Kitchen Clash: Cooking Duels"
+config/description="Originele 2D tijdsmanagement-kookgame met duels."
+run/main_scene="res://scenes/main.tscn"
+config/features=PackedStringArray("4.3", "Mobile")
+config/quit_on_go_back=false
+config/icon="res://icon.png"
+
+[autoload]
+
+DB="*res://scripts/core/data_db.gd"
+Save="*res://scripts/core/save_game.gd"
+Meta="*res://scripts/core/meta.gd"
+Sfx="*res://scripts/view/sfx.gd"
+Net="*res://scripts/net/net_client.gd"
+
+[display]
+
+window/size/viewport_width=1920
+window/size/viewport_height=1080
+window/size/window_width_override=1280
+window/size/window_height_override=720
+window/stretch/mode="canvas_items"
+window/stretch/aspect="expand"
+window/handheld/orientation=4
+
+[input_devices]
+
+pointing/emulate_mouse_from_touch=true
+
+[rendering]
+
+renderer/rendering_method="mobile"
+renderer/rendering_method.mobile="mobile"
+anti_aliasing/quality/msaa_2d=2
+environment/defaults/default_clear_color=Color(0.169, 0.42, 0.22, 1)

@@ -1,0 +1,4 @@
+{
+  "default_server": "ws://127.0.0.1:9080",
+  "web_default_server": ""
+}

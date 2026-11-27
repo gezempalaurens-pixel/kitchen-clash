@@ -1,0 +1,47 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Kitchen Clash bots.json",
+  "type": "object",
+  "additionalProperties": {
+    "type": "object",
+    "required": [
+      "name",
+      "reaction_ms",
+      "error_chance",
+      "burn_chance",
+      "powerups",
+      "rating"
+    ],
+    "properties": {
+      "name": {
+        "type": "object"
+      },
+      "reaction_ms": {
+        "type": "number"
+      },
+      "error_chance": {
+        "type": "number",
+        "minimum": 0,
+        "maximum": 1
+      },
+      "burn_chance": {
+        "type": "number",
+        "minimum": 0,
+        "maximum": 1
+      },
+      "powerups": {
+        "enum": [
+          "none",
+          "random",
+          "smart"
+        ]
+      },
+      "combo_focus": {
+        "type": "boolean"
+      },
+      "rating": {
+        "type": "integer"
+      }
+    }
+  }
+}

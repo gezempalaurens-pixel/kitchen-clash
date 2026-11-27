@@ -1,0 +1,10 @@
+{
+  "pepper_bomb":    { "kind": "sabotage", "name": { "nl": "Pepper Bomb", "en": "Pepper Bomb" },    "desc": { "nl": "Alles op het vuur van je rivaal staat 3 s dichter bij aanbranden.", "en": "Everything on your rival's heat is 3 s closer to burning." }, "burn_seconds": 3.0, "weight_seconds": 3.0, "icon": "pepper" },
+  "slippery_floor": { "kind": "sabotage", "name": { "nl": "Gladde Vloer", "en": "Slippery Floor" }, "desc": { "nl": "Serveren bij je rivaal gaat 5 s lang trager.", "en": "Your rival serves slower for 5 s." }, "duration": 5.0, "serve_delay": 0.45, "icon": "puddle" },
+  "rush_hour":      { "kind": "sabotage", "name": { "nl": "Spitsuur", "en": "Rush Hour" },        "desc": { "nl": "Stuur 2 haastige klanten naar je rivaal.", "en": "Send 2 hasty customers to your rival." }, "customers": 2, "customer_type": "hasty", "weight_seconds": 6.0, "icon": "clock" },
+  "smoke_screen":   { "kind": "sabotage", "name": { "nl": "Rookgordijn", "en": "Smoke Screen" },   "desc": { "nl": "De bestelballonnen van je rivaal zijn 4 s half onzichtbaar.", "en": "Your rival's order bubbles fade for 4 s." }, "duration": 4.0, "icon": "smoke" },
+  "frozen_fridge":  { "kind": "sabotage", "name": { "nl": "Bevroren Koelkast", "en": "Frozen Fridge" }, "desc": { "nl": "Eén ingrediënt van je rivaal is 4 s bevroren.", "en": "One of your rival's ingredients freezes for 4 s." }, "duration": 4.0, "icon": "ice" },
+  "chefs_shield":   { "kind": "defense",  "name": { "nl": "Chef-schild", "en": "Chef's Shield" },  "desc": { "nl": "Houdt de volgende sabotage tegen.", "en": "Blocks the next sabotage." }, "duration": 60.0, "icon": "shield" },
+  "turbo_burner":   { "kind": "defense",  "name": { "nl": "Turbobrander", "en": "Turbo Burner" },  "desc": { "nl": "Je apparaten werken 6 s lang 30% sneller.", "en": "Your appliances run 30% faster for 6 s." }, "duration": 6.0, "speed": 1.3, "icon": "flame" },
+  "calm_music":     { "kind": "defense",  "name": { "nl": "Rustige Muziek", "en": "Calm Music" },  "desc": { "nl": "Je klanten verliezen 5 s lang geen geduld.", "en": "Your customers lose no patience for 5 s." }, "duration": 5.0, "icon": "note" }
+}

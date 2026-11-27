@@ -1,0 +1,40 @@
+name: Build web app
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+concurrency:
+  group: pages
+  cancel-in-progress: true
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Download Godot 4.3 + web templates
+        run: |
+          wget -q https://github.com/godotengine/godot/releases/download/4.3-stable/Godot_v4.3-stable_linux.x86_64.zip
+          unzip -q Godot_v4.3-stable_linux.x86_64.zip
+          python3 tools/fetch_web_templates.py
+      - name: Export
+        run: |
+          ./Godot_v4.3-stable_linux.x86_64 --headless --editor --quit || true
+          mkdir -p export/web
+          ./Godot_v4.3-stable_linux.x86_64 --headless --export-release "Web" export/web/index.html
+          touch export/web/.nojekyll
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: export/web
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4

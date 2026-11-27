@@ -1,0 +1,31 @@
+{
+  "modes": {
+    "quick":    { "name": { "nl": "Snel (90 s)", "en": "Quick (90 s)" },        "duration": 90 },
+    "standard": { "name": { "nl": "Standaard (180 s)", "en": "Standard (180 s)" }, "duration": 180 },
+    "first_to": { "name": { "nl": "Eerst tot 400", "en": "First to 400" },      "duration": 300, "target": 400 }
+  },
+  "lost_penalty": 30,
+  "loadout_size": 3,
+  "default_loadout": ["pepper_bomb", "rush_hour", "chefs_shield"],
+  "meter": { "per_item": 14, "per_combo": 3, "max_charges": 3 },
+  "cooldown": 8.0,
+  "max_sabotage_share": 0.25,
+  "final_speedup_seconds": 15,
+  "emotes": ["yum", "oops", "hot", "gg"],
+  "emote_text": {
+    "yum": { "nl": "Lekker!", "en": "Yummy!" },
+    "oops": { "nl": "Oeps!", "en": "Oops!" },
+    "hot": { "nl": "Te heet!", "en": "Too hot!" },
+    "gg": { "nl": "GG", "en": "GG" }
+  },
+  "rewards": { "win_coins": 60, "loss_coins": 20, "win_xp": 50, "loss_xp": 20, "win_key": 1 },
+  "leagues": [
+    { "id": "brons",       "name": { "nl": "Brons", "en": "Bronze" },       "min": 0,    "color": "#c9823f" },
+    { "id": "zilver",      "name": { "nl": "Zilver", "en": "Silver" },      "min": 1100, "color": "#b8c4cc" },
+    { "id": "goud",        "name": { "nl": "Goud", "en": "Gold" },          "min": 1250, "color": "#ffc928" },
+    { "id": "platina",     "name": { "nl": "Platina", "en": "Platinum" },   "min": 1400, "color": "#7fe3d8" },
+    { "id": "diamant",     "name": { "nl": "Diamant", "en": "Diamond" },    "min": 1550, "color": "#7fb3ff" },
+    { "id": "meesterchef", "name": { "nl": "Meesterchef", "en": "Master Chef" }, "min": 1700, "color": "#e8433a" }
+  ],
+  "elo": { "start": 1000, "k": 32, "season_days": 28 }
+}

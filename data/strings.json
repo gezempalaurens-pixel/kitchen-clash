@@ -1,0 +1,926 @@
+{
+  "title": {
+    "nl": "KITCHEN CLASH",
+    "en": "KITCHEN CLASH"
+  },
+  "subtitle": {
+    "nl": "Cooking Duels",
+    "en": "Cooking Duels"
+  },
+  "duel": {
+    "nl": "DUEL",
+    "en": "DUEL"
+  },
+  "duel_soon": {
+    "nl": "Komt in stap 2",
+    "en": "Coming in step 2"
+  },
+  "solo": {
+    "nl": "Solo",
+    "en": "Solo"
+  },
+  "restaurants": {
+    "nl": "Restaurants",
+    "en": "Restaurants"
+  },
+  "shop": {
+    "nl": "Winkel",
+    "en": "Shop"
+  },
+  "profile": {
+    "nl": "Profiel",
+    "en": "Profile"
+  },
+  "settings": {
+    "nl": "Instellingen",
+    "en": "Settings"
+  },
+  "soon": {
+    "nl": "Binnenkort",
+    "en": "Coming soon"
+  },
+  "coins": {
+    "nl": "Munten",
+    "en": "Coins"
+  },
+  "back": {
+    "nl": "Terug",
+    "en": "Back"
+  },
+  "close": {
+    "nl": "Sluiten",
+    "en": "Close"
+  },
+  "music": {
+    "nl": "Muziek",
+    "en": "Music"
+  },
+  "sound": {
+    "nl": "Geluid",
+    "en": "Sound"
+  },
+  "vibration": {
+    "nl": "Trillen",
+    "en": "Vibration"
+  },
+  "language": {
+    "nl": "Taal: Nederlands",
+    "en": "Language: English"
+  },
+  "level": {
+    "nl": "Level",
+    "en": "Level"
+  },
+  "locked": {
+    "nl": "Op slot",
+    "en": "Locked"
+  },
+  "customers": {
+    "nl": "Klanten",
+    "en": "Customers"
+  },
+  "time": {
+    "nl": "Tijd",
+    "en": "Time"
+  },
+  "paused": {
+    "nl": "Pauze",
+    "en": "Paused"
+  },
+  "resume": {
+    "nl": "Verder koken",
+    "en": "Keep cooking"
+  },
+  "restart": {
+    "nl": "Opnieuw",
+    "en": "Restart"
+  },
+  "menu": {
+    "nl": "Menu",
+    "en": "Menu"
+  },
+  "levels": {
+    "nl": "Levels",
+    "en": "Levels"
+  },
+  "next": {
+    "nl": "Volgende",
+    "en": "Next"
+  },
+  "won": {
+    "nl": "Level gehaald!",
+    "en": "Level complete!"
+  },
+  "lost": {
+    "nl": "Niet gehaald",
+    "en": "Not completed"
+  },
+  "served": {
+    "nl": "Klanten geholpen",
+    "en": "Customers served"
+  },
+  "lost_cust": {
+    "nl": "Klanten weggelopen",
+    "en": "Customers lost"
+  },
+  "burnt": {
+    "nl": "Aangebrand",
+    "en": "Burnt"
+  },
+  "max_combo": {
+    "nl": "Hoogste combo",
+    "en": "Best combo"
+  },
+  "critic_stars": {
+    "nl": "Criticus-sterren",
+    "en": "Critic stars"
+  },
+  "goal": {
+    "nl": "Doel",
+    "en": "Goal"
+  },
+  "goal_coins": {
+    "nl": "%d munten voor 1 ster",
+    "en": "%d coins for 1 star"
+  },
+  "req_max_lost": {
+    "nl": "Hoogstens %d klanten laten weglopen",
+    "en": "Lose at most %d customers"
+  },
+  "req_min_combo": {
+    "nl": "Haal een combo van %d",
+    "en": "Reach a combo of %d"
+  },
+  "req_no_burn": {
+    "nl": "Laat niets aanbranden",
+    "en": "Burn nothing"
+  },
+  "req_min_served": {
+    "nl": "Help minstens %d klanten",
+    "en": "Serve at least %d customers"
+  },
+  "ok": {
+    "nl": "Gelukt",
+    "en": "Done"
+  },
+  "fail": {
+    "nl": "Mislukt",
+    "en": "Failed"
+  },
+  "trash": {
+    "nl": "Weg",
+    "en": "Trash"
+  },
+  "warmer": {
+    "nl": "Warmhoudbak",
+    "en": "Warmer"
+  },
+  "t_need_base": {
+    "nl": "Leg eerst een broodje op een bord",
+    "en": "Put a bun on a plate first"
+  },
+  "t_no_plate": {
+    "nl": "Alle borden zijn vol",
+    "en": "All plates are full"
+  },
+  "t_full": {
+    "nl": "Alles is bezet",
+    "en": "No free spot"
+  },
+  "t_holder_full": {
+    "nl": "De warmhoudbak is vol",
+    "en": "The warmer is full"
+  },
+  "t_locked": {
+    "nl": "Nog niet in dit level",
+    "en": "Not in this level yet"
+  },
+  "t_lost": {
+    "nl": "Klant weg!",
+    "en": "Customer left!"
+  },
+  "t_perfect": {
+    "nl": "Perfect Service +%d",
+    "en": "Perfect Service +%d"
+  },
+  "t_critic": {
+    "nl": "Criticus tevreden!",
+    "en": "Critic impressed!"
+  },
+  "t_select": {
+    "nl": "Tik op een klant om dit bord te geven",
+    "en": "Tap a customer to serve this plate"
+  },
+  "combo": {
+    "nl": "COMBO x%d",
+    "en": "COMBO x%d"
+  },
+  "combo_mult": {
+    "nl": "x%s munten",
+    "en": "x%s coins"
+  },
+  "loading": {
+    "nl": "Keuken opwarmen…",
+    "en": "Heating up the kitchen…"
+  },
+  "tips": {
+    "nl": [
+      "Een groene ring betekent: klaar. Oranje knipperen: snel, hij brandt bijna aan!",
+      "Serveer binnen 3 seconden na elkaar voor een combo tot x2 munten.",
+      "Tik op een bord om het te kiezen. Toppings gaan dan naar dat bord.",
+      "Hoe meer hartjes een klant nog heeft, hoe hoger de fooi.",
+      "Een fout gerecht kost de klant een hartje geduld."
+    ],
+    "en": [
+      "A green ring means ready. Flashing orange: hurry, it is about to burn!",
+      "Serve within 3 seconds of each other for a combo up to x2 coins.",
+      "Tap a plate to select it. Toppings then go to that plate.",
+      "The more hearts a customer has left, the bigger the tip.",
+      "A wrong dish costs the customer one heart of patience."
+    ]
+  },
+  "add": {
+    "nl": "Toevoegen",
+    "en": "Add"
+  },
+  "appliances": {
+    "nl": "Apparaten",
+    "en": "Appliances"
+  },
+  "boss": {
+    "nl": "BAAS",
+    "en": "BOSS"
+  },
+  "bot_fallback": {
+    "nl": "Geen tegenstander gevonden. Je speelt tegen een bot van jouw niveau (telt niet voor je rang).",
+    "en": "No opponent found. You play a bot of your level (does not count for rank)."
+  },
+  "bot_note": {
+    "nl": "Dit is een computertegenstander.",
+    "en": "This is a computer opponent."
+  },
+  "buy_for": {
+    "nl": "Kopen: %d munten",
+    "en": "Buy: %d coins"
+  },
+  "buy_gems": {
+    "nl": "Kopen: %d edelstenen",
+    "en": "Buy: %d gems"
+  },
+  "buy_premium": {
+    "nl": "Premium Chef Pass: %d edelstenen",
+    "en": "Premium Chef Pass: %d gems"
+  },
+  "buy_wood": {
+    "nl": "Houten kist halen (1 sleutel)",
+    "en": "Get a wooden chest (1 key)"
+  },
+  "by_forfeit": {
+    "nl": "Door opgave",
+    "en": "By forfeit"
+  },
+  "cancel": {
+    "nl": "Annuleren",
+    "en": "Cancel"
+  },
+  "chef_level": {
+    "nl": "Chef-level",
+    "en": "Chef level"
+  },
+  "chest_open": {
+    "nl": "Kist geopend!",
+    "en": "Chest opened!"
+  },
+  "claim": {
+    "nl": "Ophalen",
+    "en": "Claim"
+  },
+  "club_goal": {
+    "nl": "Clubdoel deze week: %d / %d gewonnen duels",
+    "en": "Club goal this week: %d / %d duels won"
+  },
+  "club_join": {
+    "nl": "Maken of meedoen",
+    "en": "Create or join"
+  },
+  "club_leave": {
+    "nl": "Club verlaten",
+    "en": "Leave club"
+  },
+  "club_name_ph": {
+    "nl": "Naam van de club",
+    "en": "Club name"
+  },
+  "club_none": {
+    "nl": "Je zit nog niet in een club. Een club heeft maximaal 30 leden en een gezamenlijk weekdoel.",
+    "en": "You are not in a club yet. A club has up to 30 members and a weekly goal."
+  },
+  "combo_short": {
+    "nl": "Combo",
+    "en": "Combo"
+  },
+  "connect": {
+    "nl": "Verbinden",
+    "en": "Connect"
+  },
+  "continue": {
+    "nl": "Verder",
+    "en": "Continue"
+  },
+  "cosmetics_hint": {
+    "nl": "Muts, schort en accessoires kies je in de winkel.",
+    "en": "Pick hats, aprons and accessories in the shop."
+  },
+  "create_room": {
+    "nl": "Kamer maken",
+    "en": "Create room"
+  },
+  "cup_final": {
+    "nl": "Finale",
+    "en": "Final"
+  },
+  "cup_next_week": {
+    "nl": "Volgende week is er een nieuwe Chef Cup.",
+    "en": "A new Chef Cup starts next week."
+  },
+  "cup_out": {
+    "nl": "Uitgeschakeld",
+    "en": "Knocked out"
+  },
+  "cup_play": {
+    "nl": "Speel tegen %s",
+    "en": "Play %s"
+  },
+  "cup_qf": {
+    "nl": "Kwartfinale",
+    "en": "Quarter-final"
+  },
+  "cup_sf": {
+    "nl": "Halve finale",
+    "en": "Semi-final"
+  },
+  "cup_week": {
+    "nl": "Chef Cup van week %s · 8 chefs · knock-out",
+    "en": "Chef Cup week %s · 8 chefs · knock-out"
+  },
+  "cup_won": {
+    "nl": "Je hebt de Chef Cup gewonnen!",
+    "en": "You won the Chef Cup!"
+  },
+  "cups_won": {
+    "nl": "Chef Cups gewonnen",
+    "en": "Chef Cups won"
+  },
+  "customize": {
+    "nl": "Uiterlijk",
+    "en": "Appearance"
+  },
+  "daily_login": {
+    "nl": "Dagelijkse beloning",
+    "en": "Daily reward"
+  },
+  "daily_quests": {
+    "nl": "Opdrachten van vandaag",
+    "en": "Today's quests"
+  },
+  "day": {
+    "nl": "Dag",
+    "en": "Day"
+  },
+  "difficulty": {
+    "nl": "Niveau",
+    "en": "Difficulty"
+  },
+  "draw": {
+    "nl": "Gelijkspel",
+    "en": "Draw"
+  },
+  "duel_bot": {
+    "nl": "Tegen een bot",
+    "en": "Bot duel"
+  },
+  "duel_casual": {
+    "nl": "Casual online",
+    "en": "Casual online"
+  },
+  "duel_ranked": {
+    "nl": "Ranked online",
+    "en": "Ranked online"
+  },
+  "duel_friend": {
+    "nl": "Vriendenduel",
+    "en": "Friend duel"
+  },
+  "duel_split": {
+    "nl": "Lokaal (2 spelers)",
+    "en": "Local (2 players)"
+  },
+  "duel_cup": {
+    "nl": "Chef Cup",
+    "en": "Chef Cup"
+  },
+  "duel_team": {
+    "nl": "Team Kitchen 2v2 (later)",
+    "en": "Team Kitchen 2v2 (later)"
+  },
+  "duel_hint": {
+    "nl": "Online spelen vraagt een draaiende server (zie README). Tegen bots en lokaal werkt altijd.",
+    "en": "Online play needs a running server (see README). Bots and local play always work."
+  },
+  "duels": {
+    "nl": "Duels",
+    "en": "Duels"
+  },
+  "equip": {
+    "nl": "Aandoen",
+    "en": "Equip"
+  },
+  "equipped": {
+    "nl": "Aan",
+    "en": "Equipped"
+  },
+  "fav_rest": {
+    "nl": "Favoriet restaurant",
+    "en": "Favourite restaurant"
+  },
+  "find_match": {
+    "nl": "Zoek tegenstander",
+    "en": "Find opponent"
+  },
+  "flagged": {
+    "nl": "Let op: onmogelijke acties gemeld",
+    "en": "Note: impossible actions flagged"
+  },
+  "forfeit": {
+    "nl": "Opgeven",
+    "en": "Forfeit"
+  },
+  "forfeit_q": {
+    "nl": "Wil je opgeven? Je verliest dit duel.",
+    "en": "Forfeit? You will lose this duel."
+  },
+  "friend_add_ph": {
+    "nl": "Spelerscode van je vriend",
+    "en": "Your friend's player code"
+  },
+  "friend_code_ph": {
+    "nl": "Code van je vriend",
+    "en": "Friend's code"
+  },
+  "friends_note": {
+    "nl": "Voeg vrienden toe met hun spelerscode (zie hun profiel).",
+    "en": "Add friends with their player code (see their profile)."
+  },
+  "from_pass": {
+    "nl": "Uit de Chef Pass",
+    "en": "From the Chef Pass"
+  },
+  "gems": {
+    "nl": "Edelstenen",
+    "en": "Gems"
+  },
+  "gems_note": {
+    "nl": "Edelstenen verdien je met levels, opdrachten, kisten en de Chef Pass. Kopen met echt geld zit niet in dit prototype.",
+    "en": "Earn gems from levels, quests, chests and the Chef Pass. Real-money purchases are not part of this prototype."
+  },
+  "hair": {
+    "nl": "Haarkleur",
+    "en": "Hair colour"
+  },
+  "hairstyle": {
+    "nl": "Kapsel",
+    "en": "Hairstyle"
+  },
+  "incoming": {
+    "nl": "%s!",
+    "en": "%s!"
+  },
+  "ingredients": {
+    "nl": "Ingrediënten",
+    "en": "Ingredients"
+  },
+  "interior": {
+    "nl": "Interieur",
+    "en": "Interior"
+  },
+  "join": {
+    "nl": "Meedoen",
+    "en": "Join"
+  },
+  "keep_playing": {
+    "nl": "Doorspelen",
+    "en": "Keep playing"
+  },
+  "keys": {
+    "nl": "Sleutels",
+    "en": "Keys"
+  },
+  "keys_have": {
+    "nl": "Je hebt %d sleutels",
+    "en": "You have %d keys"
+  },
+  "lb_global": {
+    "nl": "Wereld",
+    "en": "Global"
+  },
+  "lb_country": {
+    "nl": "Land",
+    "en": "Country"
+  },
+  "lb_friends": {
+    "nl": "Vrienden",
+    "en": "Friends"
+  },
+  "lb_club": {
+    "nl": "Club",
+    "en": "Club"
+  },
+  "leaderboards": {
+    "nl": "Ranglijsten",
+    "en": "Leaderboards"
+  },
+  "level_up": {
+    "nl": "Chef-level %d!",
+    "en": "Chef level %d!"
+  },
+  "loadout": {
+    "nl": "Kies %d power-ups",
+    "en": "Pick %d power-ups"
+  },
+  "local_record": {
+    "nl": "Jouw rang: %d (%s)",
+    "en": "Your rating: %d (%s)"
+  },
+  "lost_short": {
+    "nl": "Weg",
+    "en": "Lost"
+  },
+  "lost_short2": {
+    "nl": "verloren",
+    "en": "lost"
+  },
+  "match_found": {
+    "nl": "Tegenstander gevonden!",
+    "en": "Opponent found!"
+  },
+  "matchmaking": {
+    "nl": "Zoeken…",
+    "en": "Searching…"
+  },
+  "max": {
+    "nl": "Maximaal",
+    "en": "Maxed"
+  },
+  "mode": {
+    "nl": "Duur",
+    "en": "Mode"
+  },
+  "needs_server": {
+    "nl": "Hiervoor is een verbinding met de server nodig.",
+    "en": "This needs a connection to the server."
+  },
+  "needs_stars": {
+    "nl": "Nodig: sterren",
+    "en": "Needs stars:"
+  },
+  "net_connecting": {
+    "nl": "Verbinden met server…",
+    "en": "Connecting to server…"
+  },
+  "net_fail": {
+    "nl": "Geen verbinding met de server. Staat hij aan? Check het adres bij Instellingen.",
+    "en": "Cannot reach the server. Is it running? Check the address in Settings."
+  },
+  "net_lost": {
+    "nl": "Verbinding verloren",
+    "en": "Connection lost"
+  },
+  "net_offline": {
+    "nl": "Offline",
+    "en": "Offline"
+  },
+  "net_online": {
+    "nl": "Verbonden",
+    "en": "Connected"
+  },
+  "net_opp_back": {
+    "nl": "Tegenstander is terug",
+    "en": "Opponent is back"
+  },
+  "net_opp_left": {
+    "nl": "Tegenstander kwijt… nog 15 s om terug te komen",
+    "en": "Opponent disconnected… 15 s to come back"
+  },
+  "net_queued": {
+    "nl": "Zoeken naar een tegenstander…",
+    "en": "Looking for an opponent…"
+  },
+  "net_reconnecting": {
+    "nl": "Opnieuw verbinden…",
+    "en": "Reconnecting…"
+  },
+  "net_wait_result": {
+    "nl": "Uitslag van de server ophalen…",
+    "en": "Getting the result from the server…"
+  },
+  "no_chests": {
+    "nl": "Je hebt geen kisten.",
+    "en": "You have no chests."
+  },
+  "no_replays": {
+    "nl": "Nog geen duels gespeeld.",
+    "en": "No duels played yet."
+  },
+  "online_note": {
+    "nl": "Je tegenstander wordt gezocht op niveau.",
+    "en": "Your opponent is matched on rating."
+  },
+  "open_keys": {
+    "nl": "Openen (%d sleutels)",
+    "en": "Open (%d keys)"
+  },
+  "opponent": {
+    "nl": "Tegenstander",
+    "en": "Opponent"
+  },
+  "pass_info": {
+    "nl": "Seizoen %d · trede %d · nog %d dagen",
+    "en": "Season %d · tier %d · %d days left"
+  },
+  "pass_note": {
+    "nl": "De Chef Pass geeft alleen cosmetica en gemak. Nooit voordeel in ranked.",
+    "en": "The Chef Pass only gives cosmetics and convenience. Never an advantage in ranked."
+  },
+  "player1": {
+    "nl": "Speler 1",
+    "en": "Player 1"
+  },
+  "player2": {
+    "nl": "Speler 2",
+    "en": "Player 2"
+  },
+  "player_code": {
+    "nl": "Jouw spelerscode: %s",
+    "en": "Your player code: %s"
+  },
+  "q_high": {
+    "nl": "hoog",
+    "en": "high"
+  },
+  "q_low": {
+    "nl": "laag",
+    "en": "low"
+  },
+  "quality": {
+    "nl": "Graphics: %s",
+    "en": "Graphics: %s"
+  },
+  "rank": {
+    "nl": "Rang",
+    "en": "Rating"
+  },
+  "ranked_note": {
+    "nl": "Ranked: upgrades tellen niet mee, iedereen kookt met dezelfde keuken.",
+    "en": "Ranked: upgrades are off, everyone cooks with the same kitchen."
+  },
+  "recent": {
+    "nl": "Recente tegenstanders",
+    "en": "Recent opponents"
+  },
+  "rematch": {
+    "nl": "Revanche",
+    "en": "Rematch"
+  },
+  "replays": {
+    "nl": "Replays",
+    "en": "Replays"
+  },
+  "restaurant": {
+    "nl": "Restaurant",
+    "en": "Restaurant"
+  },
+  "room_share": {
+    "nl": "Geef deze code aan je vriend",
+    "en": "Give this code to your friend"
+  },
+  "score": {
+    "nl": "Score",
+    "en": "Score"
+  },
+  "sent": {
+    "nl": "%s verstuurd!",
+    "en": "%s sent!"
+  },
+  "server": {
+    "nl": "Server",
+    "en": "Server"
+  },
+  "server_hint": {
+    "nl": "Server: %s",
+    "en": "Server: %s"
+  },
+  "server_score": {
+    "nl": "Servertelling: %d – %d",
+    "en": "Server count: %d – %d"
+  },
+  "set_music": {
+    "nl": "Muziek",
+    "en": "Music"
+  },
+  "set_sfx": {
+    "nl": "Geluid",
+    "en": "Sound"
+  },
+  "set_vibration": {
+    "nl": "Trillen",
+    "en": "Vibration"
+  },
+  "set_colorblind": {
+    "nl": "Kleurenblindmodus",
+    "en": "Colour-blind mode"
+  },
+  "set_big_text": {
+    "nl": "Grotere tekst",
+    "en": "Bigger text"
+  },
+  "set_reduce_flash": {
+    "nl": "Minder flitsen en schudden",
+    "en": "Fewer flashes and shaking"
+  },
+  "set_left_handed": {
+    "nl": "Linkshandige modus",
+    "en": "Left-handed mode"
+  },
+  "settings_note": {
+    "nl": "Alles is ook zonder geluid te spelen: elke toestand heeft een vorm en icoon.",
+    "en": "Everything is playable without sound: every state has a shape and icon."
+  },
+  "shop_note": {
+    "nl": "Alles hier is cosmetisch. Prijzen staan er altijd bij.",
+    "en": "Everything here is cosmetic. Prices are always shown."
+  },
+  "skin": {
+    "nl": "Huidskleur",
+    "en": "Skin tone"
+  },
+  "slot": {
+    "nl": "plek",
+    "en": "slot"
+  },
+  "slot_hat": {
+    "nl": "Muts",
+    "en": "Hat"
+  },
+  "slot_apron": {
+    "nl": "Schort",
+    "en": "Apron"
+  },
+  "slot_acc": {
+    "nl": "Accessoire",
+    "en": "Accessory"
+  },
+  "slot_kitchen": {
+    "nl": "Keuken-skin",
+    "en": "Kitchen skin"
+  },
+  "split_note": {
+    "nl": "Speel samen op één tablet of pc. Ieder tikt in de eigen helft.",
+    "en": "Play together on one tablet or PC. Each player taps in their own half."
+  },
+  "stars": {
+    "nl": "Sterren",
+    "en": "Stars"
+  },
+  "start_duel": {
+    "nl": "Start duel",
+    "en": "Start duel"
+  },
+  "stop": {
+    "nl": "Stoppen",
+    "en": "Stop"
+  },
+  "t_blocked": {
+    "nl": "Tegengehouden door Chef-schild!",
+    "en": "Blocked by Chef's Shield!"
+  },
+  "t_cap": {
+    "nl": "Je rivaal heeft al genoeg sabotage gehad",
+    "en": "Your rival has had enough sabotage"
+  },
+  "t_frozen": {
+    "nl": "Bevroren! Even wachten…",
+    "en": "Frozen! Wait a moment…"
+  },
+  "t_need_input": {
+    "nl": "Eerst iets laten rijzen",
+    "en": "Let something rise first"
+  },
+  "t_slippery": {
+    "nl": "Gladde vloer! Rustig aan…",
+    "en": "Slippery floor! Easy now…"
+  },
+  "tab_shop": {
+    "nl": "Winkel",
+    "en": "Shop"
+  },
+  "tab_chests": {
+    "nl": "Kisten",
+    "en": "Chests"
+  },
+  "tab_pass": {
+    "nl": "Chef Pass",
+    "en": "Chef Pass"
+  },
+  "tab_profile": {
+    "nl": "Profiel",
+    "en": "Profile"
+  },
+  "tab_friends": {
+    "nl": "Vrienden",
+    "en": "Friends"
+  },
+  "tab_club": {
+    "nl": "Club",
+    "en": "Club"
+  },
+  "tab_leaderboards": {
+    "nl": "Ranglijsten",
+    "en": "Leaderboards"
+  },
+  "tier": {
+    "nl": "Trede",
+    "en": "Tier"
+  },
+  "up_interior": {
+    "nl": "+%d%% geduld · +%d%% fooi",
+    "en": "+%d%% patience · +%d%% tips"
+  },
+  "up_price": {
+    "nl": "+%d%% verkoopprijs",
+    "en": "+%d%% sale price"
+  },
+  "up_speed": {
+    "nl": "%d%% sneller",
+    "en": "%d%% faster"
+  },
+  "upgrades": {
+    "nl": "Upgrades",
+    "en": "Upgrades"
+  },
+  "upgrades_note": {
+    "nl": "Upgrades werken in solo en in casual/vrienden (als je dat aanzet). In ranked tellen ze niet.",
+    "en": "Upgrades work in solo and casual/friends (if enabled). They do not count in ranked."
+  },
+  "upgrades_on": {
+    "nl": "Upgrades meetellen",
+    "en": "Use upgrades"
+  },
+  "waiting": {
+    "nl": "Wachten…",
+    "en": "Waiting…"
+  },
+  "watch_replay": {
+    "nl": "Replay bekijken",
+    "en": "Watch replay"
+  },
+  "winrate": {
+    "nl": "Winstpercentage",
+    "en": "Win rate"
+  },
+  "wins": {
+    "nl": "%s wint!",
+    "en": "%s wins!"
+  },
+  "won_short": {
+    "nl": "gewonnen",
+    "en": "won"
+  },
+  "you_lose": {
+    "nl": "Verloren…",
+    "en": "You lost…"
+  },
+  "you_win": {
+    "nl": "Gewonnen!",
+    "en": "You win!"
+  },
+  "share_invite": {
+    "nl": "Stuur uitnodiging",
+    "en": "Send invite"
+  },
+  "invite_copied": {
+    "nl": "Uitnodigingslink gekopieerd. Plak hem in WhatsApp.",
+    "en": "Invite link copied. Paste it in a chat."
+  },
+  "rotate": {
+    "nl": "Draai je telefoon",
+    "en": "Rotate your phone"
+  },
+  "rotate_sub": {
+    "nl": "Kitchen Clash speel je liggend",
+    "en": "Kitchen Clash is played in landscape"
+  },
+  "net_waking": {
+    "nl": "Server wordt wakker… dit kan tot een minuut duren",
+    "en": "Waking up the server… this can take up to a minute"
+  }
+}

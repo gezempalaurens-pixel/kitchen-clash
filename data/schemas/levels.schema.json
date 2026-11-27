@@ -1,0 +1,164 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Kitchen Clash levels/<restaurant>.json",
+  "type": "object",
+  "required": [
+    "restaurant",
+    "levels"
+  ],
+  "properties": {
+    "restaurant": {
+      "type": "string"
+    },
+    "levels": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "name",
+          "seed",
+          "goals"
+        ],
+        "properties": {
+          "id": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "name": {
+            "type": "object",
+            "required": [
+              "nl"
+            ]
+          },
+          "seed": {
+            "type": "integer",
+            "description": "Fixes the customer sequence; duels give both players the same seed"
+          },
+          "customers": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "time_limit": {
+            "type": "number",
+            "description": "Seconds, 0 = no limit"
+          },
+          "recipes": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "max_items": {
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 4
+          },
+          "customer_types": {
+            "type": "object",
+            "additionalProperties": {
+              "type": "number"
+            },
+            "description": "type id -> weight"
+          },
+          "spawn_interval": {
+            "type": "array",
+            "items": {
+              "type": "number"
+            },
+            "minItems": 2,
+            "maxItems": 2
+          },
+          "patience_mult": {
+            "type": "number"
+          },
+          "goals": {
+            "type": "object",
+            "required": [],
+            "properties": {
+              "coins": {
+                "type": "array",
+                "items": {
+                  "type": "integer"
+                },
+                "minItems": 3,
+                "maxItems": 3,
+                "description": "Coins for 1, 2 and 3 stars"
+              },
+              "requirements": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "required": [
+                    "type"
+                  ],
+                  "properties": {
+                    "type": {
+                      "enum": [
+                        "max_lost",
+                        "min_combo",
+                        "no_burn",
+                        "min_served"
+                      ]
+                    },
+                    "value": {
+                      "type": "integer"
+                    }
+                  }
+                }
+              },
+              "margin": {
+                "type": "array",
+                "items": {
+                  "type": "integer"
+                },
+                "description": "duel level: score lead needed for 1/2/3 stars"
+              }
+            }
+          },
+          "tutorial": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": [
+                "until",
+                "text"
+              ],
+              "properties": {
+                "until": {
+                  "type": "string",
+                  "description": "Event kind, or kind:item (e.g. cook_start:patty)"
+                },
+                "text": {
+                  "type": "object",
+                  "required": [
+                    "nl"
+                  ]
+                }
+              }
+            }
+          },
+          "type": {
+            "enum": [
+              "solo",
+              "duel"
+            ],
+            "description": "duel = bot duel level (uses bot, mode, goals.margin)"
+          },
+          "bot": {
+            "type": "string",
+            "description": "duel level: bot id from bots.json"
+          },
+          "mode": {
+            "type": "string",
+            "description": "duel level: mode id from duel.json"
+          },
+          "final_customer": {
+            "type": "string",
+            "description": "Customer type forced as the last customer, e.g. boss"
+          }
+        }
+      }
+    }
+  }
+}

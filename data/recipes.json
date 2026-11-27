@@ -1,0 +1,402 @@
+{
+  "ingredients": {
+    "bun": {
+      "name": {
+        "nl": "Broodjes",
+        "en": "Buns"
+      },
+      "icon": "bun_basket",
+      "role": "base"
+    },
+    "patty": {
+      "name": {
+        "nl": "Vlees",
+        "en": "Meat"
+      },
+      "icon": "meat_box",
+      "role": "cook"
+    },
+    "cheese": {
+      "name": {
+        "nl": "Kaas",
+        "en": "Cheese"
+      },
+      "icon": "cheese_block",
+      "role": "topping"
+    },
+    "lettuce": {
+      "name": {
+        "nl": "Sla",
+        "en": "Lettuce"
+      },
+      "icon": "lettuce_bowl",
+      "role": "topping"
+    },
+    "potato": {
+      "name": {
+        "nl": "Aardappels",
+        "en": "Potatoes"
+      },
+      "icon": "potato_sack",
+      "role": "cook"
+    },
+    "cup": {
+      "name": {
+        "nl": "Bekers",
+        "en": "Cups"
+      },
+      "icon": "cup_stack",
+      "role": "cup"
+    },
+    "dough": {
+      "name": {
+        "nl": "Deeg",
+        "en": "Dough"
+      },
+      "icon": "dough_tub",
+      "role": "cook"
+    },
+    "cupcake": {
+      "name": {
+        "nl": "Cupcakes",
+        "en": "Cupcakes"
+      },
+      "icon": "cupcake_tray",
+      "role": "base"
+    },
+    "frosting": {
+      "name": {
+        "nl": "Glazuur",
+        "en": "Frosting"
+      },
+      "icon": "frosting_bowl",
+      "role": "topping"
+    },
+    "sprinkles": {
+      "name": {
+        "nl": "Spikkels",
+        "en": "Sprinkles"
+      },
+      "icon": "sprinkle_jar",
+      "role": "topping"
+    },
+    "cherry": {
+      "name": {
+        "nl": "Kersen",
+        "en": "Cherries"
+      },
+      "icon": "cherry_bowl",
+      "role": "topping"
+    },
+    "board": {
+      "name": {
+        "nl": "Plankjes",
+        "en": "Boards"
+      },
+      "icon": "board_stack",
+      "role": "base"
+    },
+    "pizza_dough": {
+      "name": {
+        "nl": "Pizzadeeg",
+        "en": "Pizza dough"
+      },
+      "icon": "dough_ball",
+      "role": "cook"
+    },
+    "sauce": {
+      "name": {
+        "nl": "Saus",
+        "en": "Sauce"
+      },
+      "icon": "sauce_pot",
+      "role": "topping"
+    },
+    "mozzarella": {
+      "name": {
+        "nl": "Mozzarella",
+        "en": "Mozzarella"
+      },
+      "icon": "mozzarella_bowl",
+      "role": "topping"
+    },
+    "pepperoni": {
+      "name": {
+        "nl": "Pepperoni",
+        "en": "Pepperoni"
+      },
+      "icon": "pepperoni_plate",
+      "role": "topping"
+    },
+    "mushroom": {
+      "name": {
+        "nl": "Champignons",
+        "en": "Mushrooms"
+      },
+      "icon": "mushroom_bowl",
+      "role": "topping"
+    },
+    "cut": {
+      "name": {
+        "nl": "Snijden",
+        "en": "Slice"
+      },
+      "icon": "pizza_cutter",
+      "role": "topping"
+    }
+  },
+  "recipes": {
+    "burger": {
+      "name": {
+        "nl": "Burger",
+        "en": "Burger"
+      },
+      "kind": "plated",
+      "base": "bun",
+      "components": [
+        "patty"
+      ],
+      "icon": "burger",
+      "price": 10,
+      "weight": 4
+    },
+    "burger_cheese": {
+      "name": {
+        "nl": "Kaasburger",
+        "en": "Cheeseburger"
+      },
+      "kind": "plated",
+      "base": "bun",
+      "components": [
+        "patty",
+        "cheese"
+      ],
+      "icon": "burger",
+      "price": 13,
+      "weight": 3
+    },
+    "burger_lettuce": {
+      "name": {
+        "nl": "Burger met sla",
+        "en": "Lettuce burger"
+      },
+      "kind": "plated",
+      "base": "bun",
+      "components": [
+        "patty",
+        "lettuce"
+      ],
+      "icon": "burger",
+      "price": 13,
+      "weight": 2
+    },
+    "burger_deluxe": {
+      "name": {
+        "nl": "Deluxe burger",
+        "en": "Deluxe burger"
+      },
+      "kind": "plated",
+      "base": "bun",
+      "components": [
+        "patty",
+        "cheese",
+        "lettuce"
+      ],
+      "icon": "burger",
+      "price": 16,
+      "weight": 2
+    },
+    "fries": {
+      "name": {
+        "nl": "Friet",
+        "en": "Fries"
+      },
+      "kind": "held",
+      "product": "fries",
+      "holder": "fries_warmer",
+      "icon": "fries",
+      "price": 6,
+      "weight": 3
+    },
+    "cola": {
+      "name": {
+        "nl": "Cola",
+        "en": "Cola"
+      },
+      "kind": "drink",
+      "product": "cola",
+      "appliance": "soda",
+      "icon": "cola",
+      "price": 4,
+      "weight": 3
+    },
+    "croissant": {
+      "name": {
+        "nl": "Croissant",
+        "en": "Croissant"
+      },
+      "kind": "held",
+      "product": "croissant",
+      "holder": "pastry_shelf",
+      "icon": "croissant",
+      "price": 9,
+      "weight": 3
+    },
+    "cupcake_frosting": {
+      "name": {
+        "nl": "Cupcake",
+        "en": "Cupcake"
+      },
+      "kind": "plated",
+      "base": "cupcake",
+      "components": [
+        "frosting"
+      ],
+      "icon": "cupcake",
+      "price": 8,
+      "weight": 4
+    },
+    "cupcake_sprinkles": {
+      "name": {
+        "nl": "Spikkelcupcake",
+        "en": "Sprinkle cupcake"
+      },
+      "kind": "plated",
+      "base": "cupcake",
+      "components": [
+        "frosting",
+        "sprinkles"
+      ],
+      "icon": "cupcake",
+      "price": 11,
+      "weight": 3
+    },
+    "cupcake_cherry": {
+      "name": {
+        "nl": "Kersencupcake",
+        "en": "Cherry cupcake"
+      },
+      "kind": "plated",
+      "base": "cupcake",
+      "components": [
+        "frosting",
+        "cherry"
+      ],
+      "icon": "cupcake",
+      "price": 11,
+      "weight": 3
+    },
+    "cupcake_deluxe": {
+      "name": {
+        "nl": "Deluxe cupcake",
+        "en": "Deluxe cupcake"
+      },
+      "kind": "plated",
+      "base": "cupcake",
+      "components": [
+        "frosting",
+        "sprinkles",
+        "cherry"
+      ],
+      "icon": "cupcake",
+      "price": 14,
+      "weight": 2
+    },
+    "coffee": {
+      "name": {
+        "nl": "Koffie",
+        "en": "Coffee"
+      },
+      "kind": "drink",
+      "product": "coffee",
+      "appliance": "coffee",
+      "icon": "coffee",
+      "price": 5,
+      "weight": 3
+    },
+    "pizza_margherita": {
+      "name": {
+        "nl": "Margherita",
+        "en": "Margherita"
+      },
+      "kind": "plated",
+      "base": "board",
+      "components": [
+        "crust",
+        "sauce",
+        "mozzarella",
+        "cut"
+      ],
+      "icon": "pizza",
+      "price": 16,
+      "weight": 4
+    },
+    "pizza_pepperoni": {
+      "name": {
+        "nl": "Pepperoni",
+        "en": "Pepperoni"
+      },
+      "kind": "plated",
+      "base": "board",
+      "components": [
+        "crust",
+        "sauce",
+        "mozzarella",
+        "pepperoni",
+        "cut"
+      ],
+      "icon": "pizza",
+      "price": 19,
+      "weight": 3
+    },
+    "pizza_funghi": {
+      "name": {
+        "nl": "Funghi",
+        "en": "Funghi"
+      },
+      "kind": "plated",
+      "base": "board",
+      "components": [
+        "crust",
+        "sauce",
+        "mozzarella",
+        "mushroom",
+        "cut"
+      ],
+      "icon": "pizza",
+      "price": 19,
+      "weight": 3
+    },
+    "pizza_special": {
+      "name": {
+        "nl": "Speciale",
+        "en": "Special"
+      },
+      "kind": "plated",
+      "base": "board",
+      "components": [
+        "crust",
+        "sauce",
+        "mozzarella",
+        "pepperoni",
+        "mushroom",
+        "cut"
+      ],
+      "icon": "pizza",
+      "price": 23,
+      "weight": 2
+    },
+    "lemonade": {
+      "name": {
+        "nl": "Limonade",
+        "en": "Lemonade"
+      },
+      "kind": "drink",
+      "product": "lemonade",
+      "appliance": "lemon_tap",
+      "icon": "lemonade",
+      "price": 4,
+      "weight": 3
+    }
+  }
+}

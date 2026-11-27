@@ -1,0 +1,78 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Kitchen Clash duel.json",
+  "type": "object",
+  "required": [
+    "modes",
+    "lost_penalty",
+    "loadout_size",
+    "meter",
+    "cooldown",
+    "max_sabotage_share",
+    "leagues",
+    "elo"
+  ],
+  "properties": {
+    "modes": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "object",
+        "required": [
+          "duration"
+        ],
+        "properties": {
+          "duration": {
+            "type": "number"
+          },
+          "target": {
+            "type": "integer"
+          }
+        }
+      }
+    },
+    "lost_penalty": {
+      "type": "integer"
+    },
+    "loadout_size": {
+      "type": "integer"
+    },
+    "default_loadout": {
+      "type": "array"
+    },
+    "meter": {
+      "type": "object",
+      "properties": {
+        "per_item": {
+          "type": "number"
+        },
+        "per_combo": {
+          "type": "number"
+        },
+        "max_charges": {
+          "type": "integer"
+        }
+      }
+    },
+    "cooldown": {
+      "type": "number"
+    },
+    "max_sabotage_share": {
+      "type": "number"
+    },
+    "final_speedup_seconds": {
+      "type": "number"
+    },
+    "emotes": {
+      "type": "array"
+    },
+    "rewards": {
+      "type": "object"
+    },
+    "leagues": {
+      "type": "array"
+    },
+    "elo": {
+      "type": "object"
+    }
+  }
+}

@@ -1,0 +1,106 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Kitchen Clash appliances.json",
+  "type": "object",
+  "additionalProperties": {
+    "type": "object",
+    "required": [
+      "name",
+      "kind",
+      "art",
+      "input",
+      "output",
+      "slots"
+    ],
+    "properties": {
+      "name": {
+        "type": "object",
+        "required": [
+          "nl"
+        ]
+      },
+      "kind": {
+        "enum": [
+          "cooker",
+          "dispenser"
+        ]
+      },
+      "art": {
+        "type": "string",
+        "description": "Drawing style: grill, fryer, soda"
+      },
+      "input": {
+        "type": "string",
+        "description": "Ingredient id tapped to fill a slot"
+      },
+      "output": {
+        "type": "string"
+      },
+      "output_to": {
+        "type": "string",
+        "description": "cooker: 'plate' or a holder id"
+      },
+      "yield": {
+        "type": "integer",
+        "minimum": 1,
+        "description": "Portions per batch when output goes to a holder"
+      },
+      "slots": {
+        "type": "integer",
+        "minimum": 1
+      },
+      "cook_time": {
+        "type": "number",
+        "description": "Seconds until ready (cooker)"
+      },
+      "ready_window": {
+        "type": "number",
+        "description": "Seconds it stays green"
+      },
+      "warn_window": {
+        "type": "number",
+        "description": "Seconds of flashing orange before it burns"
+      },
+      "fill_time": {
+        "type": "number",
+        "description": "Seconds to fill a cup (dispenser)"
+      },
+      "upgrades": {
+        "type": "array",
+        "maxItems": 5,
+        "items": {
+          "type": "object",
+          "required": [
+            "level",
+            "cook_mult",
+            "extra_slots",
+            "cost"
+          ],
+          "properties": {
+            "level": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 5
+            },
+            "cook_mult": {
+              "type": "number"
+            },
+            "window_mult": {
+              "type": "number"
+            },
+            "extra_slots": {
+              "type": "integer"
+            },
+            "cost": {
+              "type": "integer"
+            }
+          }
+        }
+      },
+      "input_from": {
+        "type": "string",
+        "description": "Take input from this holder instead of a source (proofer -> oven)"
+      }
+    }
+  }
+}

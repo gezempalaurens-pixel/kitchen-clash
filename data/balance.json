@@ -1,0 +1,26 @@
+{
+  "max_customers": 4,
+  "hearts": 5,
+  "wrong_dish_heart_penalty": 1,
+  "spawn_interval": [3.0, 6.0],
+  "spawn_speedup_every": 30.0,
+  "spawn_speedup_factor": 0.10,
+  "spawn_min_factor": 0.4,
+  "first_spawn_delay": 1.0,
+  "walk_in_time": 1.1,
+  "leave_time": 0.9,
+  "combo_window": 3.0,
+  "combo_tiers": [
+    { "min": 0, "mult": 1.0 },
+    { "min": 3, "mult": 1.2 },
+    { "min": 5, "mult": 1.5 },
+    { "min": 8, "mult": 2.0 }
+  ],
+  "tip_base": 2.0,
+  "interior_tip_bonus": 1.0,
+  "burnt_trash_cost": 3,
+  "perfect_service_streak": 10,
+  "perfect_service_bonus": 50,
+  "plate_slots": 4,
+  "holder_capacity": 4
+}

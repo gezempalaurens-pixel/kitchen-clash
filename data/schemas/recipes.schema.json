@@ -1,0 +1,42 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Kitchen Clash recipes.json",
+  "type": "object",
+  "required": ["ingredients", "recipes"],
+  "definitions": {
+    "loc": { "type": "object", "required": ["nl"], "properties": { "nl": { "type": "string" }, "en": { "type": "string" } } }
+  },
+  "properties": {
+    "ingredients": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "object",
+        "required": ["name", "icon", "role"],
+        "properties": {
+          "name": { "$ref": "#/definitions/loc" },
+          "icon": { "type": "string", "description": "Art function for the source station, e.g. meat_box" },
+          "role": { "enum": ["base", "cook", "topping", "cup"], "description": "base = starts a plate, cook = goes into an appliance, topping = added to a plate, cup = goes under a dispenser" }
+        }
+      }
+    },
+    "recipes": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "object",
+        "required": ["name", "kind", "icon", "price", "weight"],
+        "properties": {
+          "name": { "$ref": "#/definitions/loc" },
+          "kind": { "enum": ["plated", "held", "drink"] },
+          "base": { "type": "string", "description": "plated: ingredient that starts the plate" },
+          "components": { "type": "array", "items": { "type": "string" }, "description": "plated: exact set on the plate besides the base, any order" },
+          "product": { "type": "string", "description": "held/drink: appliance output that serves this recipe" },
+          "holder": { "type": "string", "description": "held: where finished portions wait, e.g. fries_warmer" },
+          "appliance": { "type": "string", "description": "drink: dispenser id" },
+          "icon": { "type": "string" },
+          "price": { "type": "number", "minimum": 0 },
+          "weight": { "type": "number", "minimum": 0, "description": "Relative chance to appear in an order" }
+        }
+      }
+    }
+  }
+}

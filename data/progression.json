@@ -1,0 +1,94 @@
+{
+  "xp": {
+    "base": 100,
+    "per_level": 25,
+    "max_level": 100,
+    "solo_base": 10,
+    "solo_per_star": 5
+  },
+  "level_rewards": {
+    "coins_base": 50,
+    "coins_per_level": 10,
+    "gems_every": 5,
+    "gems": 5,
+    "chest_every": 10,
+    "chest": "silver"
+  },
+  "ingredient_upgrade": {
+    "price_bonus": 0.15,
+    "costs": [
+      0,
+      100,
+      250,
+      500,
+      1000
+    ]
+  },
+  "interior": {
+    "tables": {
+      "name": {
+        "nl": "Tafels",
+        "en": "Tables"
+      },
+      "patience": 0.05,
+      "tip": 0.0,
+      "costs": [
+        200,
+        500,
+        1200
+      ]
+    },
+    "floor": {
+      "name": {
+        "nl": "Vloer",
+        "en": "Floor"
+      },
+      "patience": 0.0,
+      "tip": 0.05,
+      "costs": [
+        200,
+        500,
+        1200
+      ]
+    },
+    "lights": {
+      "name": {
+        "nl": "Verlichting",
+        "en": "Lights"
+      },
+      "patience": 0.0,
+      "tip": 0.05,
+      "costs": [
+        250,
+        600,
+        1400
+      ]
+    },
+    "plants": {
+      "name": {
+        "nl": "Planten",
+        "en": "Plants"
+      },
+      "patience": 0.05,
+      "tip": 0.0,
+      "costs": [
+        250,
+        600,
+        1400
+      ]
+    },
+    "music": {
+      "name": {
+        "nl": "Muziek",
+        "en": "Music"
+      },
+      "patience": 0.03,
+      "tip": 0.03,
+      "costs": [
+        300,
+        700,
+        1600
+      ]
+    }
+  }
+}
